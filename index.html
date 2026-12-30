@@ -1,0 +1,4881 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FF1F8F">
+  <title>ニャニャンガッ!!</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij4gPHBhdGggZmlsbD0iIzBCMEIwRCIgZD0iTTIyIDEwIEw1MCAyOCBDNTUgMjYgNzMgMjYgNzggMjggTDEwNiAxMCBDMTEwIDggMTE1IDExIDExNCAxNiBMMTA4IDU0IEwxMjEgNjYgQzEyMyA2OCAxMjIgNzIgMTE5IDczIEwxMTEgNzYgTDExOCA4NyBDMTIwIDkwIDExOCA5NCAxMTQgOTUgTDEwMyA5NyBDOTUgMTEyIDgwIDEyMSA2NCAxMjEgQzQ4IDEyMSAzMyAxMTIgMjUgOTcgTDE0IDk1IEMxMCA5NCA4IDkwIDEwIDg3IEwxNyA3NiBMOSA3MyBDNiA3MiA1IDY4IDcgNjYgTDIwIDU0IEwxNyAzNyBMMjQgMzMgTDE2IDI4IEwxNCAxNiBDMTMgMTEgMTggOCAyMiAxMCBaIi8+IDxwYXRoIGZpbGw9IiNGRjFGOEYiIGQ9Ik0yNSAyMiBMNDYgMzcgQzU0IDM0IDc0IDM0IDgyIDM3IEwxMDMgMjIgTDk5IDU3IEwxMTAgNjggTDk5IDczIEwxMDYgODYgTDk1IDg5IEM4OCAxMDQgNzcgMTExIDY0IDExMSBDNTEgMTExIDQwIDEwNCAzMyA4OSBMMjIgODYgTDI5IDczIEwxOCA2OCBMMjkgNTcgTDI3IDQwIEwzMyAzNiBMMjYgMzEgWiIvPiA8cGF0aCBmaWxsPSIjMEIwQjBEIiBkPSJNMjkgMzEgTDQyIDQwIEwzMyA1MCBaIi8+IDxwYXRoIGZpbGw9IiMwQjBCMEQiIGQ9Ik05OSAyOCBMODYgNDAgTDk1IDUxIFoiLz4gPHBhdGggZmlsbD0iIzBCMEIwRCIgZD0iTTYwIDM1IEw2OCAzNSBMNjUgNTEgTDYzIDUxIFoiLz4gPHBhdGggZmlsbD0iIzBCMEIwRCIgZD0iTTQ3IDM3IEw1NCAzNiBMNTUgNDggTDUxIDQ5IFoiLz4gPHBhdGggZmlsbD0iIzBCMEIwRCIgZD0iTTc0IDM2IEw4MSAzNyBMNzcgNDkgTDczIDQ4IFoiLz4gPHBhdGggZmlsbD0iIzBCMEIwRCIgZD0iTTI3IDU2IEMzOCA1NiA0OSA2MiA1NSA3MSBDNDkgODIgMzUgODQgMjcgNzUgQzI0IDcwIDI0IDYxIDI3IDU2IFoiLz4gPHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTMxIDYxIEMzOSA2MSA0NiA2NSA1MCA3MSBDNDUgNzggMzYgNzkgMzEgNzMgQzI5IDY5IDI5IDY0IDMxIDYxIFoiLz4gPGVsbGlwc2UgY3g9IjQxIiBjeT0iNjkiIHJ4PSI0LjIiIHJ5PSI3LjgiIGZpbGw9IiMwQjBCMEQiLz4gPGNpcmNsZSBjeD0iMzcuNSIgY3k9IjY1LjUiIHI9IjIuNiIgZmlsbD0iI0ZGRkZGRiIvPiA8Y2lyY2xlIGN4PSI0NCIgY3k9IjczLjUiIHI9IjEuNCIgZmlsbD0iI0ZGMUY4RiIvPiA8cGF0aCBmaWxsPSIjMEIwQjBEIiBkPSJNMTAxIDU2IEM5MCA1NiA3OSA2MiA3MyA3MSBDNzkgODIgOTMgODQgMTAxIDc1IEMxMDQgNzAgMTA0IDYxIDEwMSA1NiBaIi8+IDxwYXRoIGZpbGw9IiNGRkZGRkYiIGQ9Ik05NyA2MSBDODkgNjEgODIgNjUgNzggNzEgQzgzIDc4IDkyIDc5IDk3IDczIEM5OSA2OSA5OSA2NCA5NyA2MSBaIi8+IDxlbGxpcHNlIGN4PSI4NyIgY3k9IjY5IiByeD0iNC4yIiByeT0iNy44IiBmaWxsPSIjMEIwQjBEIi8+IDxjaXJjbGUgY3g9IjgzLjUiIGN5PSI2NS41IiByPSIyLjYiIGZpbGw9IiNGRkZGRkYiLz4gPGNpcmNsZSBjeD0iOTAiIGN5PSI3My41IiByPSIxLjQiIGZpbGw9IiNGRjFGOEYiLz4gPHBhdGggZmlsbD0iIzBCMEIwRCIgZD0iTTU4IDc5IEw3MCA3OSBMNjQgODYgWiIvPiA8cGF0aCBmaWxsPSIjMEIwQjBEIiBkPSJNNDQgOTAgQzQ0IDk5IDU0IDEwNSA2NCA5OCBDNzQgMTA1IDg0IDk5IDg0IDkwIEw4OSA5MCBDODkgMTAzIDc3IDExMCA2NCAxMDMgQzUxIDExMCAzOSAxMDMgMzkgOTAgWiIvPiA8cGF0aCBmaWxsPSIjMEIwQjBEIiBkPSJNNjEgODMgTDY3IDgzIEw2NyA5NSBMNjEgOTUgWiIvPiA8cGF0aCBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMwQjBCMEQiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTcyIDk1IEw4MSA5NCBMNzcgMTA3IFoiLz4gPHBhdGggc3Ryb2tlPSIjMEIwQjBEIiBzdHJva2Utd2lkdGg9IjUuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNNiA2OCBMMjIgNzEgTTggODIgTDIzIDgwIE0xMjIgNjggTDEwNiA3MSBNMTIwIDgyIEwxMDUgODAiLz4gPC9zdmc+">
+  <style>
+    :root {
+      --pink: #FF1F8F;
+      --pink-hot: #FF0080;
+      --pink-soft: #FF6BB5;
+      --black: #0B0B0D;
+      --black-2: #15151A;
+      --black-3: #22222A;
+      --black-4: #30303B;
+      --white: #FFFFFF;
+      --topbar-h: 58px;
+      --radius-lg: 20px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
+      --font-main: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "BIZ UDPGothic", "Yu Gothic UI", "Meiryo", system-ui, -apple-system, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      font-family: var(--font-main);
+      background-color: var(--pink);
+      color: var(--black);
+      -webkit-tap-highlight-color: transparent;
+      overflow-x: clip;
+    }
+
+    body {
+      background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDk2IDk2Ij48ZyBmaWxsPSIjMEIwQjBEIiBmaWxsLW9wYWNpdHk9IjAuMDYiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE4LDE2KSByb3RhdGUoLTE4KSBzY2FsZSgwLjQyKSI+PGVsbGlwc2UgY3g9IjE0IiBjeT0iMjciIHJ4PSI3IiByeT0iMTAiIHRyYW5zZm9ybT0icm90YXRlKC0xOCAxNCAyNykiLz48ZWxsaXBzZSBjeD0iMjYiIGN5PSIxNiIgcng9IjciIHJ5PSIxMCIgdHJhbnNmb3JtPSJyb3RhdGUoLTYgMjYgMTYpIi8+PGVsbGlwc2UgY3g9IjM4IiBjeT0iMTYiIHJ4PSI3IiByeT0iMTAiIHRyYW5zZm9ybT0icm90YXRlKDYgMzggMTYpIi8+PGVsbGlwc2UgY3g9IjUwIiBjeT0iMjciIHJ4PSI3IiByeT0iMTAiIHRyYW5zZm9ybT0icm90YXRlKDE4IDUwIDI3KSIvPjxwYXRoIGQ9Ik0zMiAyOSBDMjEgMjkgMTQgMzkgMTYgNDkgQzE4IDU2IDI2IDU3IDMyIDU0IEMzOCA1NyA0NiA1NiA0OCA0OSBDNTAgMzkgNDMgMjkgMzIgMjkgWiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2NCw2Mikgcm90YXRlKDE0KSBzY2FsZSgwLjM4KSI+PGVsbGlwc2UgY3g9IjE0IiBjeT0iMjciIHJ4PSI3IiByeT0iMTAiIHRyYW5zZm9ybT0icm90YXRlKC0xOCAxNCAyNykiLz48ZWxsaXBzZSBjeD0iMjYiIGN5PSIxNiIgcng9IjciIHJ5PSIxMCIgdHJhbnNmb3JtPSJyb3RhdGUoLTYgMjYgMTYpIi8+PGVsbGlwc2UgY3g9IjM4IiBjeT0iMTYiIHJ4PSI3IiByeT0iMTAiIHRyYW5zZm9ybT0icm90YXRlKDYgMzggMTYpIi8+PGVsbGlwc2UgY3g9IjUwIiBjeT0iMjciIHJ4PSI3IiByeT0iMTAiIHRyYW5zZm9ybT0icm90YXRlKDE4IDUwIDI3KSIvPjxwYXRoIGQ9Ik0zMiAyOSBDMjEgMjkgMTQgMzkgMTYgNDkgQzE4IDU2IDI2IDU3IDMyIDU0IEMzOCA1NyA0NiA1NiA0OCA0OSBDNTAgMzkgNDMgMjkgMzIgMjkgWiIvPjwvZz48L2c+PC9zdmc+");
+      background-repeat: repeat;
+      background-size: 96px 96px;
+    }
+
+    body.mode-viewer {
+      background-color: var(--black);
+      background-image: none;
+      color: var(--pink);
+    }
+
+    body.modal-open {
+      overflow: hidden;
+    }
+
+    button {
+      font-family: inherit;
+      border: none;
+      outline: none;
+      cursor: pointer;
+      padding: 0;
+      background: transparent;
+      color: inherit;
+    }
+
+    button:focus-visible,
+    [role="button"]:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible {
+      outline: 3px solid var(--white);
+      outline-offset: 2px;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    /* ============================================================
+       HEADER (シンプル横長バー + 看板猫 + 枠無し)
+    ============================================================ */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: var(--black);
+      color: var(--pink);
+      width: 100%;
+    }
+
+    .header-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 11px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--pink);
+      cursor: pointer;
+      user-select: none;
+      min-width: 0;
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+      transition: transform 0.18s ease;
+    }
+
+    .brand:hover .brand-icon {
+      transform: rotate(-8deg) scale(1.08);
+    }
+
+    .brand-title {
+      margin: 0;
+      font-size: clamp(1.22rem, 3.6vw, 1.68rem);
+      font-weight: 900;
+      letter-spacing: -0.025em;
+      line-height: 1;
+      color: var(--pink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .header-pills {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .header-age-pill {
+      background-color: var(--black-3);
+      color: var(--white);
+      font-size: 0.72rem;
+      font-weight: 900;
+      padding: 6px 9px;
+      border-radius: 999px;
+      line-height: 1;
+      letter-spacing: 0.02em;
+    }
+
+    .header-count-pill {
+      background-color: var(--pink);
+      color: var(--black);
+      font-size: 0.76rem;
+      font-weight: 900;
+      padding: 6px 11px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .header-paw {
+      width: 13px;
+      height: 13px;
+      fill: currentColor;
+    }
+
+    /* Non-distorting Cat Ear Accents (画面幅が広くても歪まない) */
+    .cat-ears-strip {
+      width: 100%;
+      height: 14px;
+      background-color: transparent;
+      pointer-events: none;
+      position: relative;
+    }
+
+    .cat-ears-strip::before {
+      content: "";
+      display: block;
+      width: 100%;
+      height: 3px;
+      background-color: var(--black);
+    }
+
+    .cat-ears-inner {
+      max-width: 1240px;
+      margin: -3px auto 0;
+      padding: 0 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    .cat-ear-pair {
+      width: 56px;
+      height: 14px;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 480px) {
+      .cat-ears-inner {
+        padding: 0 18px;
+      }
+      .cat-ear-pair {
+        width: 46px;
+        height: 12px;
+      }
+    }
+
+    /* ============================================================
+       LIST VIEW (ビビッドピンク + 漆黒ブロック / 枠無し / 肉球柄)
+    ============================================================ */
+    .list-view {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .list-main {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 16px 14px 52px;
+      flex: 1;
+    }
+
+    /* Compact Filter Tabs with Cat Ears (fits neatly on 1 line on mobile) */
+    .tabs-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    .tabs-bar {
+      display: flex;
+      align-items: flex-end;
+      gap: 8px;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .tab-btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 15px;
+      border-radius: 14px;
+      font-size: 0.88rem;
+      font-weight: 900;
+      background-color: var(--black-2);
+      color: var(--pink);
+      white-space: nowrap;
+      transition: transform 0.14s ease, background-color 0.14s ease, color 0.14s ease;
+    }
+
+    .tab-btn:hover {
+      transform: translateY(-2px);
+      background-color: var(--black);
+      color: var(--white);
+    }
+
+    .tab-btn:active {
+      transform: translateY(0) scale(0.97);
+    }
+
+    .tab-btn.is-active {
+      background-color: var(--black);
+      color: var(--white);
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
+
+    .tab-btn.is-active::before,
+    .tab-btn.is-active::after {
+      content: "";
+      position: absolute;
+      top: -9px;
+      width: 0;
+      height: 0;
+      border-style: solid;
+      pointer-events: none;
+    }
+
+    .tab-btn.is-active::before {
+      left: 11px;
+      border-width: 0 7px 11px 7px;
+      border-color: transparent transparent var(--black) transparent;
+      transform: rotate(-11deg);
+    }
+
+    .tab-btn.is-active::after {
+      right: 11px;
+      border-width: 0 7px 11px 7px;
+      border-color: transparent transparent var(--black) transparent;
+      transform: rotate(11deg);
+    }
+
+    .tab-count {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 22px;
+      height: 22px;
+      padding: 0 6px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 900;
+      background-color: var(--pink);
+      color: var(--black);
+      font-variant-numeric: tabular-nums;
+    }
+
+    @media (max-width: 480px) {
+      .tabs-bar {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 6px;
+        width: 100%;
+      }
+      .tab-btn {
+        padding: 10px 6px;
+        font-size: 0.8rem;
+        gap: 4px;
+      }
+      .tab-btn.is-active {
+        padding-top: 11px;
+        padding-bottom: 11px;
+      }
+      .tab-btn svg {
+        width: 13px;
+        height: 13px;
+      }
+      .tab-count {
+        min-width: 19px;
+        height: 19px;
+        font-size: 0.68rem;
+        padding: 0 5px;
+      }
+      .tab-btn.is-active::before {
+        left: 9px;
+        border-width: 0 6px 9px 6px;
+        top: -7px;
+      }
+      .tab-btn.is-active::after {
+        right: 9px;
+        border-width: 0 6px 9px 6px;
+        top: -7px;
+      }
+    }
+
+    /* Responsive Card Grid: 2 cols mobile -> 3 -> 4 -> 5 cols PC */
+    .works-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .list-main {
+        padding: 20px 20px 60px;
+      }
+      .works-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+      }
+    }
+
+    @media (min-width: 900px) {
+      .works-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 20px;
+      }
+    }
+
+    @media (min-width: 1160px) {
+      .works-grid {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 22px;
+      }
+    }
+
+    /* Work Card (枠無し / 漆黒ボディ) */
+    .work-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      background-color: var(--black);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.16s ease;
+    }
+
+    .work-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .work-card:active {
+      transform: translateY(-1px) scale(0.98);
+    }
+
+    .work-cover-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 2 / 3;
+      background-color: var(--black-2);
+      overflow: hidden;
+    }
+
+    .work-cover-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.22s ease;
+    }
+
+    .work-card:hover .work-cover-img {
+      transform: scale(1.03);
+    }
+
+    /* Stylish Tankobon Fallback Cat Cover */
+    .cover-fallback {
+      width: 100%;
+      height: 100%;
+      background-color: var(--black-2);
+      color: var(--pink);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 18px 12px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cover-fallback-paws {
+      position: absolute;
+      inset: 0;
+      opacity: 0.13;
+      pointer-events: none;
+    }
+
+    .cover-fallback-cat {
+      width: 52%;
+      max-width: 104px;
+      height: auto;
+      margin-bottom: 10px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .cover-fallback-cat.is-pulsing {
+      animation: softCatPulse 1.4s ease-in-out infinite;
+    }
+
+    @keyframes softCatPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.65; transform: scale(0.96); }
+    }
+
+    .cover-fallback-title {
+      position: relative;
+      z-index: 1;
+      font-size: 1.02rem;
+      font-weight: 900;
+      line-height: 1.3;
+      color: var(--pink);
+      word-break: break-word;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .cover-fallback-title.is-num-title {
+      font-size: 2.05rem;
+      letter-spacing: -0.04em;
+      line-height: 1.05;
+      background-color: var(--pink);
+      color: var(--black);
+      min-width: 56px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .cover-loading-tag {
+      position: relative;
+      z-index: 1;
+      margin-top: 10px;
+      background-color: var(--black-3);
+      color: var(--pink-soft);
+      font-size: 0.68rem;
+      font-weight: 900;
+      padding: 4px 10px;
+      border-radius: 999px;
+      line-height: 1;
+      animation: pulseTag 1.1s ease-in-out infinite;
+    }
+
+    @keyframes pulseTag {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+
+    /* Card Action Buttons (押しやすい40pxターゲット) */
+    .fav-btn {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      z-index: 5;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: var(--black);
+      color: var(--pink-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .fav-btn:hover {
+      transform: scale(1.1);
+    }
+
+    .fav-btn:active {
+      transform: scale(0.9);
+    }
+
+    .fav-btn svg {
+      width: 22px;
+      height: 22px;
+      fill: currentColor;
+      opacity: 0.45;
+      transition: opacity 0.15s ease, transform 0.15s ease;
+    }
+
+    .fav-btn.is-fav {
+      background-color: var(--pink);
+      color: var(--black);
+    }
+
+    .fav-btn.is-fav svg {
+      opacity: 1;
+      transform: scale(1.06);
+    }
+
+    .card-dl-btn {
+      position: absolute;
+      bottom: 8px;
+      right: 8px;
+      z-index: 5;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background-color: var(--black);
+      color: var(--pink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .card-dl-btn:hover {
+      transform: scale(1.1);
+      background-color: var(--pink);
+      color: var(--black);
+    }
+
+    .card-dl-btn:active {
+      transform: scale(0.9);
+    }
+
+    .card-dl-btn svg {
+      width: 19px;
+      height: 19px;
+      fill: currentColor;
+    }
+
+    .read-badge {
+      position: absolute;
+      top: 9px;
+      left: 9px;
+      z-index: 5;
+      background-color: var(--pink);
+      color: var(--black);
+      font-size: 0.72rem;
+      font-weight: 900;
+      padding: 5px 10px;
+      border-radius: 999px;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      letter-spacing: 0.02em;
+    }
+
+    .work-meta {
+      padding: 11px 12px 13px;
+      background-color: var(--black);
+      color: var(--pink);
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .work-title {
+      margin: 0;
+      font-size: 0.94rem;
+      font-weight: 900;
+      line-height: 1.3;
+      color: var(--pink);
+      word-break: break-word;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      font-variant-numeric: tabular-nums;
+      transition: color 0.14s ease;
+    }
+
+    .work-meta-paw {
+      width: 14px;
+      height: 14px;
+      fill: var(--black-4);
+      flex-shrink: 0;
+      transition: fill 0.14s ease, transform 0.14s ease;
+    }
+
+    .work-card:hover .work-title {
+      color: var(--white);
+    }
+
+    .work-card:hover .work-meta-paw {
+      fill: var(--pink);
+      transform: rotate(12deg) scale(1.12);
+    }
+
+    /* Empty State */
+    .empty-state {
+      background-color: var(--black);
+      color: var(--pink);
+      border-radius: var(--radius-lg);
+      padding: 42px 22px;
+      text-align: center;
+      max-width: 560px;
+      margin: 24px auto;
+    }
+
+    .empty-cat {
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 14px;
+    }
+
+    .empty-title {
+      margin: 0 0 8px;
+      font-size: 1.2rem;
+      font-weight: 900;
+      color: var(--white);
+    }
+
+    .empty-desc {
+      margin: 0 auto;
+      max-width: 440px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      line-height: 1.65;
+      color: var(--pink-soft);
+    }
+
+    .empty-code {
+      margin: 18px auto 0;
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      background-color: var(--black-2);
+      color: var(--white);
+      text-align: left;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.78rem;
+      line-height: 1.55;
+      overflow-x: auto;
+      white-space: pre;
+    }
+
+    .empty-action-btn {
+      margin-top: 20px;
+      background-color: var(--pink);
+      color: var(--black);
+      font-weight: 900;
+      font-size: 0.92rem;
+      padding: 12px 24px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.14s ease;
+    }
+
+    .empty-action-btn:hover {
+      transform: translateY(-2px);
+    }
+
+    /* Clean Two-Tier Cat Footer */
+    .site-footer {
+      background-color: var(--black);
+      color: var(--pink);
+      padding: 20px 16px calc(20px + env(safe-area-inset-bottom, 0px));
+      text-align: center;
+    }
+
+    .footer-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer-brand-row {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-size: 0.86rem;
+      font-weight: 900;
+      color: var(--pink);
+    }
+
+    .footer-paws {
+      display: inline-flex;
+      gap: 5px;
+      align-items: center;
+    }
+
+    .footer-paws svg {
+      width: 14px;
+      height: 14px;
+      fill: var(--pink);
+    }
+
+    .footer-tools {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .footer-pill-btn {
+      background-color: var(--black-2);
+      color: var(--pink-soft);
+      font-size: 0.74rem;
+      font-weight: 900;
+      padding: 7px 13px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: transform 0.14s ease, background-color 0.14s ease, color 0.14s ease;
+    }
+
+    .footer-pill-btn:hover {
+      transform: translateY(-1px);
+      background-color: var(--pink);
+      color: var(--black);
+    }
+
+    .footer-pill-btn.is-off {
+      opacity: 0.7;
+    }
+
+    /* ============================================================
+       VIEWER VIEW (漆黒 / ド真ん中 / 縦スクロール隙間ゼロ)
+    ============================================================ */
+    .viewer-view {
+      min-height: 100vh;
+      background-color: var(--black);
+      color: var(--pink);
+      padding-top: calc(var(--topbar-h) + 4px);
+    }
+
+    .viewer-topbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: var(--topbar-h);
+      z-index: 100;
+      background-color: var(--pink);
+      color: var(--black);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 0 10px;
+    }
+
+    @media (min-width: 640px) {
+      .viewer-topbar {
+        padding: 0 16px;
+        gap: 12px;
+      }
+    }
+
+    .topbar-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .v-back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background-color: var(--black);
+      color: var(--pink);
+      font-size: 0.82rem;
+      font-weight: 900;
+      height: 38px;
+      padding: 0 13px;
+      border-radius: 999px;
+      flex-shrink: 0;
+      transition: transform 0.14s ease, color 0.14s ease;
+    }
+
+    .v-back-btn:hover {
+      transform: scale(1.04);
+      color: var(--white);
+    }
+
+    .v-title {
+      margin: 0;
+      font-size: 0.94rem;
+      font-weight: 900;
+      color: var(--black);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      min-width: 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .page-counter {
+      background-color: var(--black);
+      color: var(--white);
+      font-size: 0.8rem;
+      font-weight: 900;
+      height: 36px;
+      padding: 0 11px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .v-icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      height: 38px;
+      padding: 0 12px;
+      border-radius: 999px;
+      background-color: var(--black);
+      color: var(--pink);
+      font-size: 0.78rem;
+      font-weight: 900;
+      white-space: nowrap;
+      transition: transform 0.14s ease, background-color 0.14s ease, color 0.14s ease;
+    }
+
+    .v-icon-btn:hover {
+      transform: scale(1.05);
+      color: var(--white);
+    }
+
+    .v-icon-btn.is-active {
+      background-color: var(--white);
+      color: var(--black);
+    }
+
+    .v-paw-btn {
+      width: 38px;
+      height: 38px;
+      padding: 0;
+    }
+
+    .v-paw-btn svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+      opacity: 0.45;
+    }
+
+    .v-paw-btn.is-active svg {
+      opacity: 1;
+    }
+
+    /* Unified Top Progress Rail (展開中はピンク / 閲覧中はホワイトで読了進捗表示) */
+    .viewer-rail {
+      position: fixed;
+      top: var(--topbar-h);
+      left: 0;
+      right: 0;
+      z-index: 98;
+      height: 4px;
+      background-color: var(--black-3);
+      pointer-events: none;
+    }
+
+    .viewer-rail-fill {
+      height: 100%;
+      width: 0%;
+      background-color: var(--white);
+      transition: width 0.12s ease;
+    }
+
+    .viewer-rail-fill.is-streaming {
+      background-color: var(--pink);
+    }
+
+    .stream-pill {
+      position: fixed;
+      left: 14px;
+      bottom: calc(22px + env(safe-area-inset-bottom, 0px));
+      z-index: 94;
+      max-width: calc(100vw - 104px);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      background-color: var(--black-2);
+      color: var(--pink);
+      font-size: 0.74rem;
+      font-weight: 900;
+      padding: 8px 13px;
+      border-radius: 999px;
+      pointer-events: none;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Loading Panel */
+    .viewer-loading {
+      max-width: 440px;
+      margin: 68px auto 0;
+      padding: 36px 24px;
+      text-align: center;
+    }
+
+    .loading-cat-wrap {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 14px;
+      animation: catBounce 0.9s ease-in-out infinite;
+    }
+
+    @keyframes catBounce {
+      0%, 100% { transform: translateY(0) rotate(-3deg); }
+      50% { transform: translateY(-10px) rotate(3deg); }
+    }
+
+    .loading-heading {
+      margin: 0 0 6px;
+      font-size: 1.2rem;
+      font-weight: 900;
+      color: var(--pink);
+    }
+
+    .loading-sub {
+      margin: 0 0 20px;
+      font-size: 0.86rem;
+      font-weight: 800;
+      color: var(--white);
+      min-height: 1.3em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 20px;
+      border-radius: 999px;
+      background-color: var(--black-3);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background-color: var(--pink);
+      border-radius: 999px;
+      transition: width 0.16s ease;
+    }
+
+    .progress-fill.is-indeterminate {
+      width: 38% !important;
+      animation: slideBar 1.1s ease-in-out infinite;
+    }
+
+    @keyframes slideBar {
+      0% { transform: translateX(-110%); }
+      100% { transform: translateX(300%); }
+    }
+
+    .progress-percent {
+      margin-top: 12px;
+      font-size: 1.35rem;
+      font-weight: 900;
+      color: var(--pink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Error Panel */
+    .viewer-error {
+      max-width: 520px;
+      margin: 52px auto 0;
+      padding: 34px 24px;
+      text-align: center;
+      background-color: var(--black-2);
+      border-radius: var(--radius-lg);
+    }
+
+    .error-cat {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 12px;
+    }
+
+    .error-title {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+      font-weight: 900;
+      color: var(--pink);
+    }
+
+    .error-msg {
+      margin: 0 0 16px;
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.6;
+      word-break: break-word;
+    }
+
+    .error-hints {
+      margin: 0 0 22px;
+      padding: 14px 16px 14px 30px;
+      border-radius: var(--radius-sm);
+      background-color: var(--black);
+      color: var(--pink-soft);
+      text-align: left;
+      font-size: 0.84rem;
+      font-weight: 700;
+      line-height: 1.65;
+    }
+
+    .error-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    /* Flat Buttons */
+    .btn-pink {
+      background-color: var(--pink);
+      color: var(--black);
+      font-weight: 900;
+      font-size: 0.94rem;
+      padding: 13px 22px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      transition: transform 0.14s ease, background-color 0.14s ease;
+    }
+
+    .btn-pink:hover {
+      transform: translateY(-2px);
+      background-color: var(--pink-soft);
+    }
+
+    .btn-pink:active {
+      transform: translateY(0) scale(0.97);
+    }
+
+    .btn-dark {
+      background-color: var(--black-3);
+      color: var(--white);
+      font-weight: 900;
+      font-size: 0.92rem;
+      padding: 13px 20px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      transition: transform 0.14s ease, background-color 0.14s ease;
+    }
+
+    .btn-dark:hover {
+      transform: translateY(-2px);
+      background-color: var(--black-4);
+    }
+
+    .btn-dark:active {
+      transform: translateY(0) scale(0.97);
+    }
+
+    .btn-ghost {
+      background-color: transparent;
+      color: var(--pink-soft);
+      font-weight: 800;
+      font-size: 0.82rem;
+      padding: 10px 16px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      transition: color 0.14s ease, background-color 0.14s ease;
+    }
+
+    .btn-ghost:hover {
+      color: var(--white);
+      background-color: var(--black-2);
+    }
+
+    /* Manga Pages Stage (ド真ん中 / 隙間ゼロ) */
+    .pages-stage {
+      width: 100%;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0;
+      background-color: var(--black);
+      font-size: 0;
+      line-height: 0;
+    }
+
+    .manga-page {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin: 0;
+      padding: 0;
+      vertical-align: top;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+
+    .manga-page-slot {
+      width: 100%;
+      min-height: 180px;
+      padding: 28px 16px;
+      background-color: var(--black-2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--pink);
+      font-size: 0.84rem;
+      font-weight: 900;
+      line-height: 1.5;
+    }
+
+    .stream-more-row {
+      width: 100%;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 22px 16px 64px;
+      text-align: center;
+      background-color: var(--black-2);
+      color: var(--pink);
+      font-size: 0.86rem;
+      font-weight: 900;
+    }
+
+    /* Refined End-of-Chapter Card (2×2 親指グリッド + 次の作品ヒーローボタン) */
+    .viewer-footer {
+      width: 100%;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 36px 16px 96px;
+      text-align: center;
+      background-color: var(--black);
+    }
+
+    .viewer-end-card {
+      position: relative;
+      background-color: var(--black-2);
+      border-radius: var(--radius-lg);
+      padding: 30px 20px 22px;
+      max-width: 520px;
+      margin: 0 auto;
+    }
+
+    .viewer-end-card::before,
+    .viewer-end-card::after {
+      content: "";
+      position: absolute;
+      top: -11px;
+      width: 0;
+      height: 0;
+      border-style: solid;
+      pointer-events: none;
+    }
+
+    .viewer-end-card::before {
+      left: 34px;
+      border-width: 0 10px 15px 10px;
+      border-color: transparent transparent var(--black-2) transparent;
+      transform: rotate(-10deg);
+    }
+
+    .viewer-end-card::after {
+      right: 34px;
+      border-width: 0 10px 15px 10px;
+      border-color: transparent transparent var(--black-2) transparent;
+      transform: rotate(10deg);
+    }
+
+    .viewer-end-cat {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 10px;
+    }
+
+    .viewer-end-label {
+      margin: 0 0 18px;
+      font-size: 1.02rem;
+      font-weight: 900;
+      color: var(--white);
+    }
+
+    .viewer-next-btn {
+      width: 100%;
+      background-color: var(--pink);
+      color: var(--black);
+      font-size: 1rem;
+      font-weight: 900;
+      padding: 15px 20px;
+      border-radius: var(--radius-md);
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      margin-bottom: 14px;
+      transition: transform 0.14s ease, background-color 0.14s ease;
+    }
+
+    .viewer-next-btn:hover {
+      transform: translateY(-2px);
+      background-color: var(--pink-soft);
+    }
+
+    .viewer-next-sub {
+      font-size: 0.74rem;
+      font-weight: 900;
+      opacity: 0.85;
+    }
+
+    .viewer-next-title {
+      font-size: 1.06rem;
+      font-weight: 900;
+      max-width: 100%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .viewer-end-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .viewer-end-grid .btn-pink,
+    .viewer-end-grid .btn-dark {
+      width: 100%;
+      padding: 12px 10px;
+      font-size: 0.86rem;
+    }
+
+    .viewer-end-top-wrap {
+      margin-top: 4px;
+    }
+
+    /* Floating Back-to-Top Circle Button (右下常駐 + 猫耳) */
+    .scroll-top-btn {
+      position: fixed;
+      right: 16px;
+      bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+      z-index: 95;
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background-color: var(--pink);
+      color: var(--black);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      transition: transform 0.16s ease, background-color 0.16s ease;
+    }
+
+    .scroll-top-btn::before,
+    .scroll-top-btn::after {
+      content: "";
+      position: absolute;
+      top: -6px;
+      width: 0;
+      height: 0;
+      border-style: solid;
+      pointer-events: none;
+    }
+
+    .scroll-top-btn::before {
+      left: 7px;
+      border-width: 0 6px 11px 6px;
+      border-color: transparent transparent var(--pink) transparent;
+      transform: rotate(-16deg);
+    }
+
+    .scroll-top-btn::after {
+      right: 7px;
+      border-width: 0 6px 11px 6px;
+      border-color: transparent transparent var(--pink) transparent;
+      transform: rotate(16deg);
+    }
+
+    .scroll-top-btn:hover {
+      transform: translateY(-3px) scale(1.06);
+      background-color: var(--pink-soft);
+    }
+
+    .scroll-top-btn:active {
+      transform: scale(0.92);
+    }
+
+    .scroll-top-btn svg {
+      width: 22px;
+      height: 22px;
+      fill: currentColor;
+    }
+
+    .scroll-top-label {
+      font-size: 0.56rem;
+      line-height: 1;
+      margin-top: -1px;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+    }
+
+    /* Toast feedback */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+      transform: translateX(-50%) translateY(20px);
+      z-index: 260;
+      background-color: var(--black);
+      color: var(--pink);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 900;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.18s ease, transform 0.18s ease;
+      white-space: nowrap;
+      max-width: calc(100vw - 32px);
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    body.mode-viewer .toast {
+      background-color: var(--pink);
+      color: var(--black);
+    }
+
+    .toast.is-show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* ============================================================
+       MODALS (共通猫耳デザイン / 年齢確認ゲート & DL申請フォーム)
+    ============================================================ */
+    .dl-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background-color: rgba(11, 11, 13, 0.88);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 14px;
+      overflow-y: auto;
+    }
+
+    .age-gate-backdrop {
+      z-index: 300;
+      background-color: var(--pink);
+      background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDk2IDk2Ij48ZyBmaWxsPSIjMEIwQjBEIiBmaWxsLW9wYWNpdHk9IjAuMDYiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE4LDE2KSByb3RhdGUoLTE4KSBzY2FsZSgwLjQyKSI+PGVsbGlwc2UgY3g9IjE0IiBjeT0iMjciIHJ4PSI3IiByeT0iMTAiIHRyYW5zZm9ybT0icm90YXRlKC0xOCAxNCAyNykiLz48ZWxsaXBzZSBjeD0iMjYiIGN5PSIxNiIgcng9IjciIHJ5PSIxMCIgdHJhbnNmb3JtPSJyb3RhdGUoLTYgMjYgMTYpIi8+PGVsbGlwc2UgY3g9IjM4IiBjeT0iMTYiIHJ4PSI3IiByeT0iMTAiIHRyYW5zZm9ybT0icm90YXRlKDYgMzggMTYpIi8+PGVsbGlwc2UgY3g9IjUwIiBjeT0iMjciIHJ4PSI3IiByeT0iMTAiIHRyYW5zZm9ybT0icm90YXRlKDE4IDUwIDI3KSIvPjxwYXRoIGQ9Ik0zMiAyOSBDMjEgMjkgMTQgMzkgMTYgNDkgQzE4IDU2IDI2IDU3IDMyIDU0IEMzOCA1NyA0NiA1NiA0OCA0OSBDNTAgMzkgNDMgMjkgMzIgMjkgWiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2NCw2Mikgcm90YXRlKDE0KSBzY2FsZSgwLjM4KSI+PGVsbGlwc2UgY3g9IjE0IiBjeT0iMjciIHJ4PSI3IiByeT0iMTAiIHRyYW5zZm9ybT0icm90YXRlKC0xOCAxNCAyNykiLz48ZWxsaXBzZSBjeD0iMjYiIGN5PSIxNiIgcng9IjciIHJ5PSIxMCIgdHJhbnNmb3JtPSJyb3RhdGUoLTYgMjYgMTYpIi8+PGVsbGlwc2UgY3g9IjM4IiBjeT0iMTYiIHJ4PSI3IiByeT0iMTAiIHRyYW5zZm9ybT0icm90YXRlKDYgMzggMTYpIi8+PGVsbGlwc2UgY3g9IjUwIiBjeT0iMjciIHJ4PSI3IiByeT0iMTAiIHRyYW5zZm9ybT0icm90YXRlKDE4IDUwIDI3KSIvPjxwYXRoIGQ9Ik0zMiAyOSBDMjEgMjkgMTQgMzkgMTYgNDkgQzE4IDU2IDI2IDU3IDMyIDU0IEMzOCA1NyA0NiA1NiA0OCA0OSBDNTAgMzkgNDMgMjkgMzIgMjkgWiIvPjwvZz48L2c+PC9zdmc+");
+      background-repeat: repeat;
+      background-size: 96px 96px;
+    }
+
+    .dl-modal {
+      position: relative;
+      width: 100%;
+      max-width: 460px;
+      background-color: var(--black);
+      color: var(--white);
+      border-radius: 24px;
+      padding: 26px 22px 24px;
+      margin: auto;
+    }
+
+    .dl-modal::before,
+    .dl-modal::after {
+      content: "";
+      position: absolute;
+      top: -15px;
+      width: 0;
+      height: 0;
+      border-style: solid;
+      pointer-events: none;
+    }
+
+    .dl-modal::before {
+      left: 30px;
+      border-width: 0 13px 19px 13px;
+      border-color: transparent transparent var(--black) transparent;
+      transform: rotate(-10deg);
+    }
+
+    .dl-modal::after {
+      right: 30px;
+      border-width: 0 13px 19px 13px;
+      border-color: transparent transparent var(--black) transparent;
+      transform: rotate(10deg);
+    }
+
+    .dl-modal-backdrop:not(.age-gate-backdrop) .dl-modal::before,
+    .dl-modal-backdrop:not(.age-gate-backdrop) .dl-modal::after {
+      border-color: transparent transparent var(--pink) transparent;
+    }
+
+    .dl-modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .dl-modal-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .dl-modal-cat {
+      width: 42px;
+      height: 42px;
+      flex-shrink: 0;
+    }
+
+    .dl-modal-title {
+      margin: 0;
+      font-size: 1.16rem;
+      font-weight: 900;
+      color: var(--pink);
+      line-height: 1.25;
+    }
+
+    .dl-modal-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background-color: var(--black-3);
+      color: var(--pink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.14s ease, background-color 0.14s ease, color 0.14s ease;
+    }
+
+    .dl-modal-close:hover {
+      transform: scale(1.08);
+      background-color: var(--pink);
+      color: var(--black);
+    }
+
+    .dl-target-box {
+      background-color: var(--pink);
+      color: var(--black);
+      border-radius: var(--radius-md);
+      padding: 13px 15px;
+      margin-bottom: 16px;
+    }
+
+    .dl-target-label {
+      font-size: 0.72rem;
+      font-weight: 900;
+      opacity: 0.85;
+      margin-bottom: 3px;
+    }
+
+    .dl-target-name {
+      font-size: 1rem;
+      font-weight: 900;
+      word-break: break-word;
+      line-height: 1.35;
+    }
+
+    .dl-badges-row {
+      margin-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .dl-target-to {
+      font-size: 0.72rem;
+      font-weight: 900;
+      display: inline-block;
+      background-color: var(--black);
+      color: var(--pink);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .dl-ai-badge {
+      font-size: 0.72rem;
+      font-weight: 900;
+      display: inline-block;
+      background-color: var(--white);
+      color: var(--black);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    /* Age Gate Specific */
+    .age-gate-card {
+      text-align: center;
+      padding: 32px 24px 26px;
+    }
+
+    .age-gate-cat {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 10px;
+    }
+
+    .age-site-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: var(--black-3);
+      color: var(--pink);
+      font-size: 0.76rem;
+      font-weight: 900;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .age-title {
+      margin: 0 0 14px;
+      font-size: clamp(1.3rem, 4.6vw, 1.55rem);
+      font-weight: 900;
+      color: var(--white);
+      line-height: 1.3;
+    }
+
+    .age-notice-box {
+      background-color: var(--pink);
+      color: var(--black);
+      border-radius: var(--radius-md);
+      padding: 13px 15px;
+      margin-bottom: 14px;
+      text-align: left;
+    }
+
+    .age-notice-badge {
+      display: inline-block;
+      background-color: var(--black);
+      color: var(--pink);
+      font-size: 0.72rem;
+      font-weight: 900;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 7px;
+    }
+
+    .age-notice-text {
+      margin: 0;
+      font-size: 0.88rem;
+      font-weight: 900;
+      line-height: 1.55;
+    }
+
+    .age-points {
+      margin: 0 0 20px;
+      padding: 12px 14px 12px 28px;
+      border-radius: var(--radius-sm);
+      background-color: var(--black-2);
+      color: var(--pink-soft);
+      text-align: left;
+      font-size: 0.8rem;
+      font-weight: 700;
+      line-height: 1.6;
+    }
+
+    .age-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .age-actions .btn-pink,
+    .age-actions .btn-dark {
+      width: 100%;
+      padding: 14px 10px;
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 390px) {
+      .age-actions {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .age-blocked-msg {
+      margin: 0 0 18px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--pink-soft);
+      line-height: 1.65;
+    }
+
+    .age-blocked-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .age-blocked-actions .btn-pink,
+    .age-blocked-actions .btn-dark {
+      width: 100%;
+    }
+
+    /* Download Form */
+    .dl-form {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .dl-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .dl-label {
+      font-size: 0.8rem;
+      font-weight: 900;
+      color: var(--pink);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .dl-req-pill {
+      background-color: var(--pink);
+      color: var(--black);
+      font-size: 0.65rem;
+      font-weight: 900;
+      padding: 2px 6px;
+      border-radius: 999px;
+      line-height: 1;
+    }
+
+    .dl-opt-pill {
+      background-color: var(--black-3);
+      color: var(--pink-soft);
+      font-size: 0.65rem;
+      font-weight: 900;
+      padding: 2px 6px;
+      border-radius: 999px;
+      line-height: 1;
+    }
+
+    .dl-detect-pill {
+      margin-left: auto;
+      background-color: var(--black-3);
+      color: var(--white);
+      font-size: 0.68rem;
+      font-weight: 900;
+      padding: 3px 8px;
+      border-radius: 999px;
+      line-height: 1;
+    }
+
+    .dl-detect-pill.is-valid {
+      background-color: var(--pink);
+      color: var(--black);
+    }
+
+    .dl-input,
+    .dl-textarea {
+      width: 100%;
+      font-family: inherit;
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--white);
+      background-color: var(--black-2);
+      border: none;
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      outline: none;
+    }
+
+    .dl-input:focus,
+    .dl-textarea:focus {
+      outline: 2px solid var(--pink);
+      outline-offset: 1px;
+    }
+
+    .dl-textarea {
+      min-height: 78px;
+      resize: vertical;
+      line-height: 1.5;
+    }
+
+    .dl-honeypot {
+      display: none !important;
+    }
+
+    .dl-status {
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 0.84rem;
+      font-weight: 800;
+      line-height: 1.55;
+      background-color: var(--black-2);
+      color: var(--white);
+    }
+
+    .dl-status.is-success {
+      background-color: var(--pink);
+      color: var(--black);
+    }
+
+    .dl-status.is-error {
+      background-color: var(--black-3);
+      color: var(--pink);
+    }
+
+    .dl-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 2px;
+    }
+
+    .dl-actions .btn-pink,
+    .dl-actions .btn-dark {
+      width: 100%;
+    }
+
+    .dl-actions button:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .dl-note {
+      margin: 12px 0 0;
+      font-size: 0.74rem;
+      font-weight: 700;
+      line-height: 1.55;
+      color: var(--pink-soft);
+      text-align: center;
+    }
+
+    @media (max-width: 560px) {
+      .v-dl-text {
+        display: none;
+      }
+      .v-icon-btn {
+        padding: 0 10px;
+      }
+    }
+
+    @media (max-width: 460px) {
+      .v-read-text,
+      .v-back-text {
+        display: none;
+      }
+      .v-back-btn {
+        padding: 0 10px;
+      }
+      .header-age-pill {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Reusable SVG Symbols (猫・肉球・アイコン一式 / グラデーション無し) -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="ico-cat-main" viewBox="0 0 128 128">
+      <path fill="#0B0B0D" d="M22 10 L50 28 C55 26 73 26 78 28 L106 10 C110 8 115 11 114 16 L108 54 L121 66 C123 68 122 72 119 73 L111 76 L118 87 C120 90 118 94 114 95 L103 97 C95 112 80 121 64 121 C48 121 33 112 25 97 L14 95 C10 94 8 90 10 87 L17 76 L9 73 C6 72 5 68 7 66 L20 54 L17 37 L24 33 L16 28 L14 16 C13 11 18 8 22 10 Z"/>
+      <path fill="#FF1F8F" d="M25 22 L46 37 C54 34 74 34 82 37 L103 22 L99 57 L110 68 L99 73 L106 86 L95 89 C88 104 77 111 64 111 C51 111 40 104 33 89 L22 86 L29 73 L18 68 L29 57 L27 40 L33 36 L26 31 Z"/>
+      <path fill="#0B0B0D" d="M29 31 L42 40 L33 50 Z"/>
+      <path fill="#0B0B0D" d="M99 28 L86 40 L95 51 Z"/>
+      <path fill="#0B0B0D" d="M60 35 L68 35 L65 51 L63 51 Z"/>
+      <path fill="#0B0B0D" d="M47 37 L54 36 L55 48 L51 49 Z"/>
+      <path fill="#0B0B0D" d="M74 36 L81 37 L77 49 L73 48 Z"/>
+      <path fill="#0B0B0D" d="M27 56 C38 56 49 62 55 71 C49 82 35 84 27 75 C24 70 24 61 27 56 Z"/>
+      <path fill="#FFFFFF" d="M31 61 C39 61 46 65 50 71 C45 78 36 79 31 73 C29 69 29 64 31 61 Z"/>
+      <ellipse cx="41" cy="69" rx="4.2" ry="7.8" fill="#0B0B0D"/>
+      <circle cx="37.5" cy="65.5" r="2.6" fill="#FFFFFF"/>
+      <circle cx="44" cy="73.5" r="1.4" fill="#FF1F8F"/>
+      <path fill="#0B0B0D" d="M101 56 C90 56 79 62 73 71 C79 82 93 84 101 75 C104 70 104 61 101 56 Z"/>
+      <path fill="#FFFFFF" d="M97 61 C89 61 82 65 78 71 C83 78 92 79 97 73 C99 69 99 64 97 61 Z"/>
+      <ellipse cx="87" cy="69" rx="4.2" ry="7.8" fill="#0B0B0D"/>
+      <circle cx="83.5" cy="65.5" r="2.6" fill="#FFFFFF"/>
+      <circle cx="90" cy="73.5" r="1.4" fill="#FF1F8F"/>
+      <path fill="#0B0B0D" d="M58 79 L70 79 L64 86 Z"/>
+      <path fill="#0B0B0D" d="M44 90 C44 99 54 105 64 98 C74 105 84 99 84 90 L89 90 C89 103 77 110 64 103 C51 110 39 103 39 90 Z"/>
+      <path fill="#0B0B0D" d="M61 83 L67 83 L67 95 L61 95 Z"/>
+      <path fill="#FFFFFF" stroke="#0B0B0D" stroke-width="3" stroke-linejoin="round" d="M72 95 L81 94 L77 107 Z"/>
+      <path stroke="#0B0B0D" stroke-width="5.5" stroke-linecap="round" d="M6 68 L22 71 M8 82 L23 80 M122 68 L106 71 M120 82 L105 80"/>
+    </symbol>
+    <symbol id="ico-cat-sad" viewBox="0 0 128 128">
+      <path fill="#FF1F8F" d="M22 26 L46 38 C54 35 74 35 82 38 L106 26 L101 60 L111 71 L100 76 L105 89 L94 92 C88 106 77 113 64 113 C51 113 40 106 34 92 L23 89 L28 76 L17 71 L27 60 Z"/>
+      <path fill="#0B0B0D" d="M30 35 L42 42 L34 52 Z"/>
+      <path fill="#0B0B0D" d="M98 35 L86 42 L94 52 Z"/>
+      <path stroke="#0B0B0D" stroke-width="6.5" stroke-linecap="round" d="M34 62 L50 76 M50 62 L34 76 M78 62 L94 76 M94 62 L78 76"/>
+      <path fill="#0B0B0D" d="M59 80 L69 80 L64 86 Z"/>
+      <path fill="none" stroke="#0B0B0D" stroke-width="5.5" stroke-linecap="round" d="M47 98 Q55 90 64 96 Q73 90 81 98"/>
+      <path stroke="#0B0B0D" stroke-width="5" stroke-linecap="round" d="M10 74 L24 76 M12 86 L25 84 M118 74 L104 76 M116 86 L103 84"/>
+    </symbol>
+
+    <symbol id="ico-paw" viewBox="0 0 64 64">
+      <ellipse cx="14" cy="27" rx="7" ry="10" transform="rotate(-18 14 27)"/>
+      <ellipse cx="26" cy="16" rx="7" ry="10" transform="rotate(-6 26 16)"/>
+      <ellipse cx="38" cy="16" rx="7" ry="10" transform="rotate(6 38 16)"/>
+      <ellipse cx="50" cy="27" rx="7" ry="10" transform="rotate(18 50 27)"/>
+      <path d="M32 29 C21 29 14 39 16 49 C18 56 26 57 32 54 C38 57 46 56 48 49 C50 39 43 29 32 29 Z"/>
+    </symbol>
+
+    <symbol id="ico-back" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M15.4 4.4a1.5 1.5 0 0 1 0 2.12L10.92 11H20a1.5 1.5 0 0 1 0 3h-9.08l4.48 4.48a1.5 1.5 0 1 1-2.12 2.12l-7.04-7.04a1.5 1.5 0 0 1 0-2.12l7.04-7.04a1.5 1.5 0 0 1 2.12 0z"/>
+    </symbol>
+
+    <symbol id="ico-up" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12 4.5a1.5 1.5 0 0 1 1.06.44l7 7a1.5 1.5 0 1 1-2.12 2.12L13.5 9.62V19a1.5 1.5 0 0 1-3 0V9.62l-4.44 4.44a1.5 1.5 0 1 1-2.12-2.12l7-7A1.5 1.5 0 0 1 12 4.5z"/>
+    </symbol>
+
+    <symbol id="ico-check" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M9.55 18.2a1.5 1.5 0 0 1-2.12 0l-4.2-4.2a1.5 1.5 0 1 1 2.12-2.12l3.14 3.14 9.16-9.16a1.5 1.5 0 1 1 2.12 2.12l-10.22 10.22z"/>
+    </symbol>
+
+    <symbol id="ico-download" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12 3.5a1.5 1.5 0 0 1 1.5 1.5v7.58l2.44-2.44a1.5 1.5 0 1 1 2.12 2.12l-5 5a1.5 1.5 0 0 1-2.12 0l-5-5a1.5 1.5 0 1 1 2.12-2.12l2.44 2.44V5A1.5 1.5 0 0 1 12 3.5zM4.5 18.5A1.5 1.5 0 0 1 6 17h12a1.5 1.5 0 0 1 0 3H6a1.5 1.5 0 0 1-1.5-1.5z"/>
+    </symbol>
+
+    <symbol id="ico-close" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M6.4 4.28a1.5 1.5 0 0 1 2.12 0L12 7.76l3.48-3.48a1.5 1.5 0 1 1 2.12 2.12L14.12 9.88l3.48 3.48a1.5 1.5 0 1 1-2.12 2.12L12 12l-3.48 3.48a1.5 1.5 0 1 1-2.12-2.12l3.48-3.48L6.4 6.4a1.5 1.5 0 0 1 0-2.12z"/>
+    </symbol>
+
+    <symbol id="ico-shield" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12 2.3l8 3.1v6.2c0 5.05-3.42 9.45-8 10.6-4.58-1.15-8-5.55-8-10.6V5.4l8-3.1zm-1.1 12.8l5.3-5.3-1.4-1.4-3.9 3.9-1.7-1.7-1.4 1.4 3.1 3.1z"/>
+    </symbol>
+  </svg>
+
+  <!-- ============================================================
+       LIST VIEW (年齢確認完了まで非表示)
+  ============================================================ -->
+  <div id="listView" class="list-view" hidden>
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="brand" id="brandHome" role="button" tabindex="0" aria-label="ニャニャンガッ!! トップへ">
+          <svg class="brand-icon" aria-hidden="true"><use href="#ico-cat-main"></use></svg>
+          <h1 class="brand-title">ニャニャンガッ!!</h1>
+        </div>
+        <div class="header-pills">
+          <span class="header-age-pill" title="対象年齢：13歳以上">13+</span>
+          <span class="header-count-pill" id="headerCountPill">
+            <svg class="header-paw" aria-hidden="true"><use href="#ico-paw"></use></svg>
+            <span id="headerTotalNum">0</span>作品
+          </span>
+        </div>
+      </div>
+    </header>
+
+    <!-- 歪まない猫耳シルエット帯 -->
+    <div class="cat-ears-strip" aria-hidden="true">
+      <div class="cat-ears-inner">
+        <svg class="cat-ear-pair" viewBox="0 0 56 14">
+          <path fill="#0B0B0D" d="M0 0 H56 V3 L52 3 L40 14 L28 3 L16 14 L4 3 H0 Z"/>
+        </svg>
+        <svg class="cat-ear-pair" viewBox="0 0 56 14">
+          <path fill="#0B0B0D" d="M0 0 H56 V3 L52 3 L40 14 L28 3 L16 14 L4 3 H0 Z"/>
+        </svg>
+      </div>
+    </div>
+
+    <main class="list-main">
+      <!-- 絞り込みタブ（すべて / お気に入り / 未読） -->
+      <div class="tabs-row">
+        <nav class="tabs-bar" aria-label="作品フィルター">
+          <button type="button" class="tab-btn is-active" data-tab="all" aria-pressed="true">
+            <span>すべて</span>
+            <span class="tab-count" id="countAll">0</span>
+          </button>
+          <button type="button" class="tab-btn" data-tab="fav" aria-pressed="false">
+            <svg width="15" height="15" fill="currentColor" aria-hidden="true"><use href="#ico-paw"></use></svg>
+            <span>お気に入り</span>
+            <span class="tab-count" id="countFav">0</span>
+          </button>
+          <button type="button" class="tab-btn" data-tab="unread" aria-pressed="false">
+            <span>未読</span>
+            <span class="tab-count" id="countUnread">0</span>
+          </button>
+        </nav>
+      </div>
+
+      <!-- 作品カードグリッド -->
+      <section id="worksGrid" class="works-grid" aria-label="作品一覧"></section>
+
+      <!-- 0件時の表示 -->
+      <section id="emptyState" class="empty-state" hidden></section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand-row">
+          <span class="footer-paws" aria-hidden="true">
+            <svg><use href="#ico-paw"></use></svg>
+            <svg><use href="#ico-paw"></use></svg>
+          </span>
+          <span>ニャニャンガッ!!</span>
+          <span class="footer-paws" aria-hidden="true">
+            <svg><use href="#ico-paw"></use></svg>
+            <svg><use href="#ico-paw"></use></svg>
+          </span>
+        </div>
+        <div class="footer-tools">
+          <button type="button" id="cacheClearBtn" class="footer-pill-btn" title="保存済みキャッシュを削除">
+            <span id="cacheStatusText">キャッシュ管理</span>
+          </button>
+          <button type="button" id="telemetryToggleBtn" class="footer-pill-btn" aria-pressed="true" title="利用状況の自動送信を切り替え">
+            <span id="telemetryToggleText">利用状況送信：ON</span>
+          </button>
+          <button type="button" id="ageReviewBtn" class="footer-pill-btn" title="年齢確認を再表示">
+            <svg width="13" height="13" aria-hidden="true"><use href="#ico-shield"></use></svg>
+            <span id="ageReviewText">年齢確認：13+</span>
+          </button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ============================================================
+       VIEWER VIEW
+  ============================================================ -->
+  <div id="viewerView" class="viewer-view" hidden>
+    <!-- 常時固定の上部メニュー -->
+    <header class="viewer-topbar">
+      <div class="topbar-left">
+        <button type="button" id="viewerBackBtn" class="v-back-btn" aria-label="一覧へ戻る">
+          <svg width="18" height="18" aria-hidden="true"><use href="#ico-back"></use></svg>
+          <span class="v-back-text">一覧へ</span>
+        </button>
+        <h2 id="viewerTitle" class="v-title"></h2>
+      </div>
+      <div class="topbar-right">
+        <span id="pageCounter" class="page-counter">0 / 0</span>
+        <button type="button" id="viewerReadBtn" class="v-icon-btn" aria-label="既読・未読を切り替え">
+          <svg width="16" height="16" aria-hidden="true"><use href="#ico-check"></use></svg>
+          <span class="v-read-text" id="viewerReadText">未読</span>
+        </button>
+        <button type="button" id="viewerDlBtn" class="v-icon-btn" aria-label="ダウンロード申請">
+          <svg width="16" height="16" aria-hidden="true"><use href="#ico-download"></use></svg>
+          <span class="v-dl-text">DL申請</span>
+        </button>
+        <button type="button" id="viewerFavBtn" class="v-icon-btn v-paw-btn" aria-label="お気に入り切り替え">
+          <svg aria-hidden="true"><use href="#ico-paw"></use></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- 統合プログレスレール（展開中はピンク / 閲覧中はホワイトで読了スクロール進捗） -->
+    <div id="viewerRail" class="viewer-rail" hidden aria-hidden="true">
+      <div id="viewerRailFill" class="viewer-rail-fill"></div>
+    </div>
+    <div id="streamPill" class="stream-pill" hidden role="status" aria-live="polite"></div>
+
+    <!-- ローディング画面 -->
+    <section id="viewerLoading" class="viewer-loading" hidden>
+      <div class="loading-cat-wrap">
+        <svg width="96" height="96" aria-hidden="true"><use href="#ico-cat-main"></use></svg>
+      </div>
+      <h3 class="loading-heading">読み込み中…</h3>
+      <p id="loadingSub" class="loading-sub">ZIPファイルを取得しています</p>
+      <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressTrack">
+        <div id="progressFill" class="progress-fill"></div>
+      </div>
+      <div id="progressPercent" class="progress-percent">0%</div>
+    </section>
+
+    <!-- エラー画面（原因ヒント + 再試行ボタン） -->
+    <section id="viewerError" class="viewer-error" hidden>
+      <div class="error-cat">
+        <svg width="96" height="96" aria-hidden="true"><use href="#ico-cat-sad"></use></svg>
+      </div>
+      <h3 class="error-title">ZIPを読み込めませんでした</h3>
+      <p id="errorMsg" class="error-msg"></p>
+      <ul id="errorHints" class="error-hints"></ul>
+      <div class="error-actions">
+        <button type="button" id="retryBtn" class="btn-pink">再試行する</button>
+        <button type="button" id="errorBackBtn" class="btn-dark">一覧へ戻る</button>
+      </div>
+    </section>
+
+    <!-- 漫画画像コンテナ（縦スクロール・隙間なし・ド真ん中） -->
+    <main id="pagesStage" class="pages-stage" hidden></main>
+    <div id="streamMoreRow" class="stream-more-row" hidden>残りのページを展開中…</div>
+
+    <!-- 最終ページの下のカード（ヒーローボタン + 2×2 親指グリッド） -->
+    <section id="viewerFooter" class="viewer-footer" hidden>
+      <div class="viewer-end-card">
+        <div class="viewer-end-cat">
+          <svg width="72" height="72" aria-hidden="true"><use href="#ico-cat-main"></use></svg>
+        </div>
+        <p id="viewerEndLabel" class="viewer-end-label">最後まで読み終えました！</p>
+        <button type="button" id="nextWorkBtn" class="viewer-next-btn" hidden>
+          <span class="viewer-next-sub">次の作品へ進む</span>
+          <span id="nextWorkTitle" class="viewer-next-title"></span>
+        </button>
+        <div class="viewer-end-grid">
+          <button type="button" id="endDlBtn" class="btn-pink">
+            <svg width="17" height="17" aria-hidden="true"><use href="#ico-download"></use></svg>
+            <span>DL申請</span>
+          </button>
+          <button type="button" id="endReadBtn" class="btn-dark">
+            <svg width="17" height="17" aria-hidden="true"><use href="#ico-check"></use></svg>
+            <span id="endReadText">既読にする</span>
+          </button>
+          <button type="button" id="endFavBtn" class="btn-dark">
+            <svg width="17" height="17" fill="currentColor" aria-hidden="true"><use href="#ico-paw"></use></svg>
+            <span id="endFavText">お気に入り</span>
+          </button>
+          <button type="button" id="endListBtn" class="btn-dark">
+            <svg width="17" height="17" aria-hidden="true"><use href="#ico-back"></use></svg>
+            <span>一覧へ戻る</span>
+          </button>
+        </div>
+        <div class="viewer-end-top-wrap">
+          <button type="button" id="endTopBtn" class="btn-ghost">
+            <svg width="15" height="15" aria-hidden="true"><use href="#ico-up"></use></svg>
+            <span>先頭ページへ戻る</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 右下に常駐する先頭へ戻る丸ボタン -->
+    <button type="button" id="scrollTopBtn" class="scroll-top-btn" aria-label="先頭へ戻る" title="先頭へ戻る">
+      <svg aria-hidden="true"><use href="#ico-up"></use></svg>
+      <span class="scroll-top-label">TOP</span>
+    </button>
+  </div>
+
+  <!-- 年齢確認モーダル（13歳以上確認：微グロ表現注意） -->
+  <div id="ageGateBackdrop" class="dl-modal-backdrop age-gate-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="ageGateTitle">
+    <div class="dl-modal age-gate-card">
+      <div id="ageConfirmPane">
+        <svg class="age-gate-cat" aria-hidden="true"><use href="#ico-cat-main"></use></svg>
+        <div><span class="age-site-tag">ニャニャンガッ!! / 年齢確認</span></div>
+        <h2 id="ageGateTitle" class="age-title">あなたは13歳以上ですか？</h2>
+
+        <div class="age-notice-box">
+          <span class="age-notice-badge">理由：微グロ表現を含むため</span>
+          <p class="age-notice-text">このサイトに掲載している漫画には、一部に微グロなど少し刺激の強めな表現が含まれます。</p>
+        </div>
+
+        <ul class="age-points">
+          <li>13歳以上の方のみ「はい（13歳以上）」を選んでお進みください。</li>
+          <li>少し苦手かも…と感じたら、無理をせず閲覧を閉じてください。</li>
+          <li>選択内容はブラウザに保存され、ページ下部からいつでも確認できます。</li>
+        </ul>
+
+        <div class="age-actions">
+          <button type="button" id="ageNoBtn" class="btn-dark">
+            <span>いいえ（13歳未満）</span>
+          </button>
+          <button type="button" id="ageYesBtn" class="btn-pink">
+            <span>はい（13歳以上）</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="ageBlockedPane" hidden>
+        <svg class="age-gate-cat" aria-hidden="true"><use href="#ico-cat-sad"></use></svg>
+        <h2 class="age-title">13歳未満の方は閲覧できません</h2>
+        <p class="age-blocked-msg">このサイトには微グロなど少し刺激の強い表現が含まれるため、13歳以上の方を対象としています。</p>
+        <div class="age-blocked-actions">
+          <button type="button" id="ageExitBtn" class="btn-pink">前のページへ戻る</button>
+          <button type="button" id="ageRetryChoiceBtn" class="btn-ghost">誤って押した場合は選択し直す</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ダウンロード申請・お問い合わせモーダル（暗号化アドレス宛て送信 / AI自動判定対応） -->
+  <div id="dlModalBackdrop" class="dl-modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="dlModalTitle">
+    <div class="dl-modal">
+      <div class="dl-modal-header">
+        <div class="dl-modal-brand">
+          <svg class="dl-modal-cat" aria-hidden="true"><use href="#ico-cat-main"></use></svg>
+          <h3 id="dlModalTitle" class="dl-modal-title">ダウンロード申請フォーム</h3>
+        </div>
+        <button type="button" id="dlModalCloseBtn" class="dl-modal-close" aria-label="閉じる">
+          <svg width="18" height="18" aria-hidden="true"><use href="#ico-close"></use></svg>
+        </button>
+      </div>
+
+      <div class="dl-target-box">
+        <div class="dl-target-label">ダウンロード希望の作品</div>
+        <div id="dlTargetTitle" class="dl-target-name"></div>
+        <div class="dl-badges-row">
+          <span class="dl-target-to">送信先：作者（暗号化保護）</span>
+          <span class="dl-ai-badge">AI自動判定対応</span>
+        </div>
+      </div>
+
+      <form id="dlForm" class="dl-form" novalidate>
+        <input type="text" id="dlHoneyInput" name="_honey" class="dl-honeypot" tabindex="-1" autocomplete="off">
+
+        <div class="dl-field">
+          <label class="dl-label" for="dlContactInput">
+            <span>電話番号 または メールアドレス</span>
+            <span class="dl-req-pill">必須</span>
+            <span id="dlContactBadge" class="dl-detect-pill">自動判定</span>
+          </label>
+          <input type="text" id="dlContactInput" class="dl-input" inputmode="text" autocomplete="tel email" placeholder="例：090-1234-5678 または mail@example.com" maxlength="120" required>
+        </div>
+
+        <div class="dl-field">
+          <label class="dl-label" for="dlNameInput">
+            <span>お名前 / ニックネーム</span>
+            <span class="dl-opt-pill">任意</span>
+          </label>
+          <input type="text" id="dlNameInput" class="dl-input" placeholder="例：ねこ好きさん（空欄なら匿名）" maxlength="60">
+        </div>
+
+        <div class="dl-field">
+          <label class="dl-label" for="dlMessageInput">
+            <span>お問い合わせ内容・ひとこと</span>
+            <span class="dl-opt-pill">任意</span>
+          </label>
+          <textarea id="dlMessageInput" class="dl-textarea" placeholder="感想やダウンロード希望のひとこと・連絡希望時間帯などがあればどうぞ！" maxlength="500"></textarea>
+        </div>
+
+        <div id="dlStatus" class="dl-status" hidden role="status" aria-live="polite"></div>
+
+        <div class="dl-actions">
+          <button type="submit" id="dlSubmitBtn" class="btn-pink">
+            <svg width="18" height="18" aria-hidden="true"><use href="#ico-download"></use></svg>
+            <span id="dlSubmitText">申請を送信する</span>
+          </button>
+          <button type="button" id="dlMailtoBtn" class="btn-dark">
+            <span>メールアプリで送る</span>
+          </button>
+        </div>
+      </form>
+
+      <p class="dl-note">自作漫画のダウンロード申請フォームです。送信内容はAIが自動判定して対応します（送信時は現在の利用状況もあわせて送信されます）。</p>
+    </div>
+  </div>
+
+  <!-- フィードバック用トースト -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- JSZip（メインCDN + フォールバック対応） -->
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js" defer></script>
+
+  <script>
+    /* =========================================================================
+       ★ 作品リスト設定（ここに追加するだけで一覧に並びます）
+       -------------------------------------------------------------------------
+       ・zip   : 【必須】ZIPファイルのURL（GitHub PagesのURL または raw.githubusercontent.com）
+       ・cover : 【任意】別画像を表紙にしたい場合のみ指定（省略するとZIP内の1枚目を自動取得＆キャッシュ！）
+       ※ タイトルは zip のファイル名（.zip を除いた名前）が自動でそのまま表示されます！
+       ※ 文字列だけで "https://..." と書いてもOKです。
+    ========================================================================= */
+    const WORKS = [
+      { zip: "https://nekosan2sd.github.io/edo/1" },
+      { zip: "https://nekosan2sd.github.io/edo/2" },
+      { zip: "https://nekosan2sd.github.io/edo/3" },
+      { zip: "https://nekosan2sd.github.io/edo/4" },
+      { zip: "https://nekosan2sd.github.io/edo/5" },
+      { zip: "https://nekosan2sd.github.io/edo/6" },
+      { zip: "https://nekosan2sd.github.io/edo/7" },
+      { zip: "https://nekosan2sd.github.io/edo/8" },
+      { zip: "https://nekosan2sd.github.io/edo/9" },
+      { zip: "https://nekosan2sd.github.io/edo/10" },
+      { zip: "https://nekosan2sd.github.io/edo/11" },
+      { zip: "https://nekosan2sd.github.io/edo/12" },
+      { zip: "https://nekosan2sd.github.io/edo/13" },
+      { zip: "https://nekosan2sd.github.io/edo/14" },
+      { zip: "https://nekosan2sd.github.io/edo/15" },
+      { zip: "https://nekosan2sd.github.io/edo/16" },
+      { zip: "https://nekosan2sd.github.io/edo/17" },
+      { zip: "https://nekosan2sd.github.io/edo/18" },
+      { zip: "https://nekosan2sd.github.io/edo/19" },
+      { zip: "https://nekosan2sd.github.io/edo/20" },
+      { zip: "https://nekosan2sd.github.io/edo/21" },
+      { zip: "https://nekosan2sd.github.io/edo/22" },
+      { zip: "https://nekosan2sd.github.io/edo/23" },
+      { zip: "https://nekosan2sd.github.io/edo/24" },
+      { zip: "https://nekosan2sd.github.io/edo/25" },
+      { zip: "https://nekosan2sd.github.io/edo/26" },
+      { zip: "https://nekosan2sd.github.io/edo/27" },
+      { zip: "https://nekosan2sd.github.io/edo/28" },
+      { zip: "https://nekosan2sd.github.io/edo/29" },
+      { zip: "https://nekosan2sd.github.io/edo/30" }
+    ];
+
+    /* 任意：FormSubmitの初回認証メールで届く匿名トークン（英数字）をここに貼ると、
+       通信時のURLからもメールアドレスを完全に隠せます（空欄のままでも暗号化アドレスで動作します） */
+    const FORMSUBMIT_TOKEN = "";
+
+    /* 任意：利用者状況の自動送信先をGoogle Apps Script等のWebhookにしたい場合はURLを記入
+       （空欄のままなら暗号化された作者アドレス宛てに1セッション1通のサマリーを自動送信します） */
+    const TELEMETRY_WEBHOOK_URL = "";
+
+    (() => {
+      "use strict";
+
+      const STORAGE_KEY_FAV = "nyanyanga_favorites_v1";
+      const STORAGE_KEY_READ = "nyanyanga_read_v1";
+      const STORAGE_KEY_VISITS = "nyanyanga_visits_v1";
+      const STORAGE_KEY_TELEMETRY_OPT = "nyanyanga_telemetry_opt_v1";
+      const SESSION_KEY_TELEMETRY_SENT = "nyanyanga_telemetry_sent_v1";
+      const STORAGE_KEY_AGE_GATE = "nyanyanga_age_ok_v1";
+      const LEGACY_KEYS = ["nyanyanga_geo_consent_v1"];
+      const LEGACY_SESSION_KEYS = ["nyanyanga_geo_sent_v1"];
+
+      // 統合キャッシュDB（v3：表紙サムネイル + 本編オリジナル原画LRUキャッシュ）
+      const CACHE_DB_NAME = "nyanyanga_cache_v3";
+      const LEGACY_DBS = ["nyanyanga_cover_cache_v1", "nyanyanga_cover_cache_v2"];
+      const STORE_COVERS = "covers";
+      const STORE_CHAPTERS = "chapters";
+
+      // 表紙キャッシュ設定（高精細かつ超軽量：1枚あたり約25〜45KB）
+      const COVER_MAX_W = 420;
+      const COVER_MAX_H = 630;
+      const COVER_WEBP_QUALITY = 0.78;
+      const COVER_JPEG_QUALITY = 0.80;
+      const COVER_MAX_ENTRIES = 60;
+      const MAX_COVER_CONCURRENCY = 2;
+
+      // 本編オリジナル原画キャッシュ設定（無劣化のまま即再読・容量安全管理）
+      const CHAPTER_MAX_ENTRIES = 3;
+      const CHAPTER_MAX_TOTAL_BYTES = 80 * 1024 * 1024;
+      const MEM_CHAPTER_MAX = 2;
+
+      // 並列展開バッチサイズ
+      const EXTRACT_BATCH_SIZE = 4;
+
+      // 暗号化済み申請先データ（HTML/JS内に平文メールアドレスを持たない）
+      const _CK = [0x5A, 0xC3, 0x91, 0x4E, 0xB7, 0x2F, 0xD8, 0x63, 0xA5, 0x1C, 0x77, 0xE2];
+      const _CS = 0x3D;
+      const _ENC_DEST = "Mpm15EwyjWy/Vf/rValnvcs=";
+      const _ENC_EP = "LE+kZcbLdA1hcJLcenkvOGsHmcSeL+G8vRDP";
+
+      function _decodeVault(b64) {
+        const bin = atob(b64);
+        const out = new Uint8Array(bin.length);
+        let acc = _CS;
+        for (let i = 0; i < bin.length; i++) {
+          const enc = bin.charCodeAt(i);
+          const k = _CK[i % _CK.length];
+          out[i] = (((enc - ((i * 17 + 29) & 0xFF)) & 0xFF) ^ k ^ acc) & 0xFF;
+          acc = (acc * 31 + enc + 7) & 0xFF;
+        }
+        return new TextDecoder("utf-8").decode(out);
+      }
+
+      function getRequestEndpoint() {
+        const target = FORMSUBMIT_TOKEN.trim() || _decodeVault(_ENC_DEST);
+        return _decodeVault(_ENC_EP) + target;
+      }
+
+      const IMAGE_EXT_MIME = {
+        jpg: "image/jpeg",
+        jpeg: "image/jpeg",
+        png: "image/png",
+        webp: "image/webp",
+        gif: "image/gif",
+        avif: "image/avif",
+        bmp: "image/bmp",
+        svg: "image/svg+xml"
+      };
+
+      const textCollator = new Intl.Collator("ja", { numeric: true, sensitivity: "base" });
+
+      // DOM References
+      const els = {
+        listView: document.getElementById("listView"),
+        viewerView: document.getElementById("viewerView"),
+        brandHome: document.getElementById("brandHome"),
+        headerTotalNum: document.getElementById("headerTotalNum"),
+        tabBtns: Array.from(document.querySelectorAll(".tab-btn")),
+        countAll: document.getElementById("countAll"),
+        countFav: document.getElementById("countFav"),
+        countUnread: document.getElementById("countUnread"),
+        worksGrid: document.getElementById("worksGrid"),
+        emptyState: document.getElementById("emptyState"),
+        cacheClearBtn: document.getElementById("cacheClearBtn"),
+        cacheStatusText: document.getElementById("cacheStatusText"),
+        telemetryToggleBtn: document.getElementById("telemetryToggleBtn"),
+        telemetryToggleText: document.getElementById("telemetryToggleText"),
+        ageReviewBtn: document.getElementById("ageReviewBtn"),
+        ageReviewText: document.getElementById("ageReviewText"),
+        viewerBackBtn: document.getElementById("viewerBackBtn"),
+        viewerTitle: document.getElementById("viewerTitle"),
+        pageCounter: document.getElementById("pageCounter"),
+        viewerReadBtn: document.getElementById("viewerReadBtn"),
+        viewerReadText: document.getElementById("viewerReadText"),
+        viewerDlBtn: document.getElementById("viewerDlBtn"),
+        viewerFavBtn: document.getElementById("viewerFavBtn"),
+        viewerRail: document.getElementById("viewerRail"),
+        viewerRailFill: document.getElementById("viewerRailFill"),
+        streamPill: document.getElementById("streamPill"),
+        viewerLoading: document.getElementById("viewerLoading"),
+        loadingSub: document.getElementById("loadingSub"),
+        progressTrack: document.getElementById("progressTrack"),
+        progressFill: document.getElementById("progressFill"),
+        progressPercent: document.getElementById("progressPercent"),
+        viewerError: document.getElementById("viewerError"),
+        errorMsg: document.getElementById("errorMsg"),
+        errorHints: document.getElementById("errorHints"),
+        retryBtn: document.getElementById("retryBtn"),
+        errorBackBtn: document.getElementById("errorBackBtn"),
+        pagesStage: document.getElementById("pagesStage"),
+        streamMoreRow: document.getElementById("streamMoreRow"),
+        viewerFooter: document.getElementById("viewerFooter"),
+        viewerEndLabel: document.getElementById("viewerEndLabel"),
+        nextWorkBtn: document.getElementById("nextWorkBtn"),
+        nextWorkTitle: document.getElementById("nextWorkTitle"),
+        endDlBtn: document.getElementById("endDlBtn"),
+        endReadBtn: document.getElementById("endReadBtn"),
+        endReadText: document.getElementById("endReadText"),
+        endFavBtn: document.getElementById("endFavBtn"),
+        endFavText: document.getElementById("endFavText"),
+        endTopBtn: document.getElementById("endTopBtn"),
+        endListBtn: document.getElementById("endListBtn"),
+        scrollTopBtn: document.getElementById("scrollTopBtn"),
+        ageGateBackdrop: document.getElementById("ageGateBackdrop"),
+        ageConfirmPane: document.getElementById("ageConfirmPane"),
+        ageBlockedPane: document.getElementById("ageBlockedPane"),
+        ageYesBtn: document.getElementById("ageYesBtn"),
+        ageNoBtn: document.getElementById("ageNoBtn"),
+        ageExitBtn: document.getElementById("ageExitBtn"),
+        ageRetryChoiceBtn: document.getElementById("ageRetryChoiceBtn"),
+        dlModalBackdrop: document.getElementById("dlModalBackdrop"),
+        dlModalCloseBtn: document.getElementById("dlModalCloseBtn"),
+        dlTargetTitle: document.getElementById("dlTargetTitle"),
+        dlForm: document.getElementById("dlForm"),
+        dlHoneyInput: document.getElementById("dlHoneyInput"),
+        dlContactInput: document.getElementById("dlContactInput"),
+        dlContactBadge: document.getElementById("dlContactBadge"),
+        dlNameInput: document.getElementById("dlNameInput"),
+        dlMessageInput: document.getElementById("dlMessageInput"),
+        dlStatus: document.getElementById("dlStatus"),
+        dlSubmitBtn: document.getElementById("dlSubmitBtn"),
+        dlSubmitText: document.getElementById("dlSubmitText"),
+        dlMailtoBtn: document.getElementById("dlMailtoBtn"),
+        toast: document.getElementById("toast")
+      };
+
+      // App State
+      const state = {
+        ageVerified: false,
+        appStarted: false,
+        works: [],
+        activeTab: "all",
+        favorites: loadSet(STORAGE_KEY_FAV),
+        reads: loadSet(STORAGE_KEY_READ),
+        currentIndex: -1,
+        navigationOrder: [],
+        objectUrls: [],
+        abortController: null,
+        totalPages: 0,
+        currentPage: 0,
+        isStreaming: false,
+        toastTimer: null,
+        scrollRaf: null,
+        // Cover extraction state
+        coverUrls: new Map(),
+        coverFailed: new Set(),
+        coverQueued: new Set(),
+        coverQueue: [],
+        coverActiveCount: 0,
+        coverControllers: new Map(),
+        coverPaused: false,
+        coverObserver: null,
+        // Unified DB + In-memory LRU lossless chapter cache
+        dbPromise: null,
+        cacheEpoch: 0,
+        jszipLoadPromise: null,
+        listScrollY: 0,
+        listDirty: false,
+        lastFocusedEl: null,
+        viewerReady: false,
+        memChapterCache: new Map(),
+        // Download Request Modal state
+        dlModalWork: null,
+        dlSubmitting: false,
+        // Usage telemetry state (位置情報取得は完全廃止・1セッション1回まとめ送信)
+        sessionStartAt: Date.now(),
+        visitCount: 1,
+        openedTitles: [],
+        telemetryEnabled: true,
+        telemetrySent: false,
+        telemetryTimer: null
+      };
+
+      // -----------------------------------------------------------------------
+      // Utility Functions
+      // -----------------------------------------------------------------------
+      function loadSet(key) {
+        try {
+          const raw = localStorage.getItem(key);
+          if (!raw) return new Set();
+          const arr = JSON.parse(raw);
+          return Array.isArray(arr) ? new Set(arr.map(String)) : new Set();
+        } catch (_) {
+          return new Set();
+        }
+      }
+
+      function saveSet(key, set) {
+        try {
+          localStorage.setItem(key, JSON.stringify(Array.from(set)));
+        } catch (_) {}
+      }
+
+      function normalizeKey(url) {
+        try {
+          const u = new URL(url, window.location.href);
+          u.hash = "";
+          return u.href;
+        } catch (_) {
+          return String(url || "").trim();
+        }
+      }
+
+      function isSameOriginUrl(url) {
+        try {
+          const u = new URL(url, window.location.href);
+          return (u.protocol === "http:" || u.protocol === "https:") && u.origin === window.location.origin;
+        } catch (_) {
+          return false;
+        }
+      }
+
+      function extractTitleFromZipUrl(zipUrl) {
+        const cleaned = String(zipUrl || "").trim().split("#")[0].split("?")[0];
+        const parts = cleaned.split("/").filter(Boolean);
+        let fileName = parts.length ? parts[parts.length - 1] : "無題";
+        try {
+          fileName = decodeURIComponent(fileName);
+        } catch (_) {}
+        const stripped = fileName.replace(/\.zip$/i, "").trim();
+        return stripped || "無題";
+      }
+
+      function showToast(message) {
+        if (state.toastTimer) clearTimeout(state.toastTimer);
+        els.toast.textContent = message;
+        els.toast.classList.add("is-show");
+        state.toastTimer = setTimeout(() => {
+          els.toast.classList.remove("is-show");
+        }, 2000);
+      }
+
+      function formatMB(bytes) {
+        return (bytes / (1024 * 1024)).toFixed(1) + " MB";
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function toHalfWidthDigits(str) {
+        return String(str)
+          .replace(/[０-９]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0xFEE0))
+          .replace(/（/g, "(")
+          .replace(/）/g, ")")
+          .replace(/　/g, " ");
+      }
+
+      function compareNaturalNumbered(aStr, bStr) {
+        const aTokens = toHalfWidthDigits(aStr).split(/(\d+)/);
+        const bTokens = toHalfWidthDigits(bStr).split(/(\d+)/);
+        const len = Math.max(aTokens.length, bTokens.length);
+
+        for (let i = 0; i < len; i++) {
+          const aPart = aTokens[i] ?? "";
+          const bPart = bTokens[i] ?? "";
+          if (aPart === bPart) continue;
+
+          const aIsNum = /^\d+$/.test(aPart);
+          const bIsNum = /^\d+$/.test(bPart);
+
+          if (aIsNum && bIsNum) {
+            const aTrim = aPart.replace(/^0+/, "") || "0";
+            const bTrim = bPart.replace(/^0+/, "") || "0";
+            if (aTrim.length !== bTrim.length) return aTrim.length - bTrim.length;
+            if (aTrim !== bTrim) return aTrim < bTrim ? -1 : 1;
+            if (aPart.length !== bPart.length) return aPart.length - bPart.length;
+          } else {
+            const cmp = textCollator.compare(aPart, bPart);
+            if (cmp !== 0) return cmp;
+          }
+        }
+        return 0;
+      }
+
+      function compareZipEntryPaths(pathA, pathB) {
+        const partsA = String(pathA).replace(/\\/g, "/").split("/").filter(Boolean);
+        const partsB = String(pathB).replace(/\\/g, "/").split("/").filter(Boolean);
+        const minLen = Math.min(partsA.length, partsB.length);
+
+        for (let i = 0; i < minLen; i++) {
+          const isLastA = i === partsA.length - 1;
+          const isLastB = i === partsB.length - 1;
+          const segA = partsA[i];
+          const segB = partsB[i];
+
+          if (isLastA && isLastB) {
+            const baseA = segA.replace(/\.[^.]+$/, "");
+            const baseB = segB.replace(/\.[^.]+$/, "");
+            const baseCmp = compareNaturalNumbered(baseA, baseB);
+            if (baseCmp !== 0) return baseCmp;
+          }
+
+          const cmp = compareNaturalNumbered(segA, segB);
+          if (cmp !== 0) return cmp;
+        }
+        return partsA.length - partsB.length;
+      }
+
+      function detectImageMimeByExt(path) {
+        const base = path.split("/").pop() || "";
+        const dotIdx = base.lastIndexOf(".");
+        if (dotIdx < 0) return null;
+        const ext = base.slice(dotIdx + 1).toLowerCase();
+        return IMAGE_EXT_MIME[ext] || null;
+      }
+
+      function detectImageMimeByMagic(uint8) {
+        if (!uint8 || uint8.length < 12) return null;
+        if (uint8[0] === 0xFF && uint8[1] === 0xD8 && uint8[2] === 0xFF) return "image/jpeg";
+        if (uint8[0] === 0x89 && uint8[1] === 0x50 && uint8[2] === 0x4E && uint8[3] === 0x47) return "image/png";
+        if (uint8[0] === 0x47 && uint8[1] === 0x49 && uint8[2] === 0x46 && uint8[3] === 0x38) return "image/gif";
+        if (
+          uint8[0] === 0x52 && uint8[1] === 0x49 && uint8[2] === 0x46 && uint8[3] === 0x46 &&
+          uint8[8] === 0x57 && uint8[9] === 0x45 && uint8[10] === 0x42 && uint8[11] === 0x50
+        ) return "image/webp";
+        if (uint8[0] === 0x42 && uint8[1] === 0x4D) return "image/bmp";
+        if (
+          uint8[4] === 0x66 && uint8[5] === 0x74 && uint8[6] === 0x79 && uint8[7] === 0x70 &&
+          uint8[8] === 0x61 && uint8[9] === 0x76 && uint8[10] === 0x69
+        ) return "image/avif";
+        return null;
+      }
+
+      function isSystemJunkEntry(entryName) {
+        const normalized = entryName.replace(/\\/g, "/");
+        if (normalized.startsWith("__MACOSX/") || normalized.includes("/__MACOSX/")) return true;
+        const base = normalized.split("/").pop() || "";
+        if (!base) return true;
+        if (base.startsWith("._")) return true;
+        const lower = base.toLowerCase();
+        if (lower === ".ds_store" || lower === "thumbs.db" || lower === "desktop.ini") return true;
+        return false;
+      }
+
+      function getSortedImageEntries(zip) {
+        const rawEntries = Object.values(zip.files).filter(
+          (entry) => !entry.dir && !isSystemJunkEntry(entry.name)
+        );
+        rawEntries.sort((a, b) => compareZipEntryPaths(a.name, b.name));
+        const extMatched = rawEntries.filter((entry) => detectImageMimeByExt(entry.name) !== null);
+        return extMatched.length > 0 ? extMatched : rawEntries;
+      }
+
+      async function fetchZipResponse(zipUrl, signal) {
+        let response = await fetch(zipUrl, { signal, mode: "cors" });
+        if (response.status === 404 && !/\.zip(?:[?#]|$)/i.test(zipUrl)) {
+          const fallbackZipUrl = zipUrl.replace(/([?#].*)?$/, ".zip$1");
+          const retryRes = await fetch(fallbackZipUrl, { signal, mode: "cors" });
+          if (retryRes.ok) response = retryRes;
+        }
+        return response;
+      }
+
+      async function inflateRawNative(u8) {
+        if (typeof DecompressionStream !== "function") return null;
+        try {
+          const stream = new Blob([u8]).stream().pipeThrough(new DecompressionStream("deflate-raw"));
+          const buf = await new Response(stream).arrayBuffer();
+          return new Uint8Array(buf);
+        } catch (_) {
+          return null;
+        }
+      }
+
+      async function tryFetchFirstImageViaRange(zipUrl, signal) {
+        if (!isSameOriginUrl(zipUrl)) return null;
+
+        async function rangeGet(url, rangeVal) {
+          return fetch(url, { signal, headers: { Range: rangeVal } });
+        }
+
+        try {
+          let targetUrl = zipUrl;
+          let tailRes = await rangeGet(targetUrl, "bytes=-65557");
+          if (tailRes.status === 404 && !/\.zip(?:[?#]|$)/i.test(zipUrl)) {
+            const alt = zipUrl.replace(/([?#].*)?$/, ".zip$1");
+            const retryRes = await rangeGet(alt, "bytes=-65557");
+            if (retryRes.ok || retryRes.status === 206) {
+              targetUrl = alt;
+              tailRes = retryRes;
+            }
+          }
+          if (tailRes.status === 404) return { notFound: true };
+          if (tailRes.status !== 206 && tailRes.status !== 200) return null;
+
+          const tailBuf = await tailRes.arrayBuffer();
+          const tailU8 = new Uint8Array(tailBuf);
+          const tailDv = new DataView(tailBuf);
+
+          let totalSize = tailU8.length;
+          let tailStart = 0;
+          const cr = tailRes.headers.get("Content-Range");
+          if (cr) {
+            const m = cr.match(/bytes\s+(\d+)-(\d+)\/(\d+)/i);
+            if (m) {
+              tailStart = parseInt(m[1], 10);
+              totalSize = parseInt(m[3], 10);
+            }
+          }
+
+          let eocdPos = -1;
+          for (let i = tailU8.length - 22; i >= 0; i--) {
+            if (tailDv.getUint32(i, true) === 0x06054b50) {
+              const commentLen = tailDv.getUint16(i + 20, true);
+              if (i + 22 + commentLen === tailU8.length) {
+                eocdPos = i;
+                break;
+              }
+            }
+          }
+          if (eocdPos < 0) return null;
+
+          const cdSize = tailDv.getUint32(eocdPos + 12, true);
+          const cdOffset = tailDv.getUint32(eocdPos + 16, true);
+          if (cdSize === 0xFFFFFFFF || cdOffset === 0xFFFFFFFF || cdSize === 0) return null;
+
+          const tailIsFullFile = tailRes.status === 200 && !cr;
+          if (cdOffset + cdSize > totalSize) return null;
+
+          let cdU8;
+          if (cdOffset >= tailStart && (cdOffset - tailStart) + cdSize <= tailU8.length) {
+            cdU8 = tailU8.subarray(cdOffset - tailStart, (cdOffset - tailStart) + cdSize);
+          } else if (tailIsFullFile) {
+            return null;
+          } else {
+            const cdRes = await rangeGet(targetUrl, `bytes=${cdOffset}-${cdOffset + cdSize - 1}`);
+            if (cdRes.status !== 206) return null;
+            const cdBuf = await cdRes.arrayBuffer();
+            if (cdBuf.byteLength < cdSize) return null;
+            cdU8 = new Uint8Array(cdBuf, 0, cdSize);
+          }
+
+          const cdDv = new DataView(cdU8.buffer, cdU8.byteOffset, cdU8.byteLength);
+          const utf8Decoder = new TextDecoder("utf-8");
+          const entries = [];
+          let pos = 0;
+
+          while (pos + 46 <= cdU8.length) {
+            if (cdDv.getUint32(pos, true) !== 0x02014b50) break;
+            const flags = cdDv.getUint16(pos + 8, true);
+            const method = cdDv.getUint16(pos + 10, true);
+            const compSize = cdDv.getUint32(pos + 20, true);
+            const nameLen = cdDv.getUint16(pos + 28, true);
+            const extraLen = cdDv.getUint16(pos + 30, true);
+            const commentLen = cdDv.getUint16(pos + 32, true);
+            const localOffset = cdDv.getUint32(pos + 42, true);
+
+            if (pos + 46 + nameLen > cdU8.length) break;
+            const nameBytes = cdU8.subarray(pos + 46, pos + 46 + nameLen);
+            const name = utf8Decoder.decode(nameBytes);
+            const isDir = name.endsWith("/");
+
+            if (!isDir && !isSystemJunkEntry(name) && compSize > 0 && compSize !== 0xFFFFFFFF && localOffset !== 0xFFFFFFFF) {
+              entries.push({ name, flags, method, compSize, localOffset, nameLen });
+            }
+            pos += 46 + nameLen + extraLen + commentLen;
+          }
+
+          if (entries.length === 0) return null;
+          entries.sort((a, b) => compareZipEntryPaths(a.name, b.name));
+          const extMatched = entries.filter((e) => detectImageMimeByExt(e.name) !== null);
+          const target = (extMatched.length > 0 ? extMatched : entries)[0];
+          if (!target) return null;
+          if ((target.flags & 0x01) !== 0) return null;
+          if (target.method !== 0 && target.method !== 8) return null;
+
+          let itemU8;
+          let itemBaseOffset = 0;
+          if (tailIsFullFile) {
+            if (target.localOffset + 30 > tailU8.length) return null;
+            itemU8 = tailU8;
+            itemBaseOffset = target.localOffset;
+          } else {
+            const estEnd = Math.min(totalSize - 1, target.localOffset + 30 + target.nameLen + 512 + target.compSize);
+            const itemRes = await rangeGet(targetUrl, `bytes=${target.localOffset}-${estEnd}`);
+            if (itemRes.status !== 206) return null;
+            itemU8 = new Uint8Array(await itemRes.arrayBuffer());
+            if (itemU8.length < 30) return null;
+          }
+
+          const itemDv = new DataView(itemU8.buffer, itemU8.byteOffset + itemBaseOffset, itemU8.byteLength - itemBaseOffset);
+          if (itemDv.getUint32(0, true) !== 0x04034b50) return null;
+          const lhNameLen = itemDv.getUint16(26, true);
+          const lhExtraLen = itemDv.getUint16(28, true);
+          const dataStart = itemBaseOffset + 30 + lhNameLen + lhExtraLen;
+
+          let compU8;
+          if (dataStart + target.compSize <= itemU8.length) {
+            compU8 = itemU8.subarray(dataStart, dataStart + target.compSize);
+          } else if (tailIsFullFile) {
+            return null;
+          } else {
+            const absStart = target.localOffset + 30 + lhNameLen + lhExtraLen;
+            if (absStart + target.compSize > totalSize) return null;
+            const exactRes = await rangeGet(targetUrl, `bytes=${absStart}-${absStart + target.compSize - 1}`);
+            if (exactRes.status !== 206) return null;
+            const exactBuf = await exactRes.arrayBuffer();
+            if (exactBuf.byteLength < target.compSize) return null;
+            compU8 = new Uint8Array(exactBuf, 0, target.compSize);
+          }
+
+          let rawU8;
+          if (target.method === 0) {
+            rawU8 = compU8;
+          } else {
+            rawU8 = await inflateRawNative(compU8);
+            if (!rawU8) return null;
+          }
+
+          const mime = detectImageMimeByExt(target.name) || detectImageMimeByMagic(rawU8);
+          if (!mime) return null;
+          return { blob: new Blob([rawU8], { type: mime }) };
+        } catch (_) {
+          return null;
+        }
+      }
+
+      function ensureJSZip() {
+        if (window.JSZip) return Promise.resolve(window.JSZip);
+        if (state.jszipLoadPromise) return state.jszipLoadPromise;
+
+        state.jszipLoadPromise = new Promise((resolve, reject) => {
+          let settled = false;
+          const finishOk = () => {
+            if (settled) return;
+            settled = true;
+            if (window.JSZip) resolve(window.JSZip);
+            else {
+              state.jszipLoadPromise = null;
+              reject(new Error("JSZIP_LOAD_FAILED"));
+            }
+          };
+          const finishErr = () => {
+            if (settled) return;
+            settled = true;
+            state.jszipLoadPromise = null;
+            reject(new Error("JSZIP_LOAD_FAILED"));
+          };
+
+          const loadFallback = () => {
+            if (window.JSZip) { finishOk(); return; }
+            const oldFallback = document.querySelector('script[data-jszip-fallback="1"]');
+            if (oldFallback) oldFallback.remove();
+            const s = document.createElement("script");
+            s.src = "https://unpkg.com/jszip@3.10.1/dist/jszip.min.js";
+            s.dataset.jszipFallback = "1";
+            const fbTimer = setTimeout(() => {
+              if (!window.JSZip) finishErr();
+              else finishOk();
+            }, 10000);
+            s.onload = () => { clearTimeout(fbTimer); finishOk(); };
+            s.onerror = () => { clearTimeout(fbTimer); finishErr(); };
+            document.head.appendChild(s);
+          };
+
+          const existing = document.querySelector('script[src*="jsdelivr"][src*="jszip"]');
+          if (existing && !existing.dataset.jszipFailed) {
+            const timer = setTimeout(() => {
+              if (!window.JSZip) loadFallback();
+              else finishOk();
+            }, 3000);
+            existing.addEventListener("load", () => { clearTimeout(timer); finishOk(); }, { once: true });
+            existing.addEventListener("error", () => {
+              clearTimeout(timer);
+              existing.dataset.jszipFailed = "1";
+              loadFallback();
+            }, { once: true });
+          } else {
+            loadFallback();
+          }
+        });
+
+        return state.jszipLoadPromise;
+      }
+
+      // -----------------------------------------------------------------------
+      // Modal Scroll Lock & Focus Trap
+      // -----------------------------------------------------------------------
+      function syncBodyModalLock() {
+        const anyOpen =
+          (els.dlModalBackdrop && !els.dlModalBackdrop.hidden) ||
+          (els.ageGateBackdrop && !els.ageGateBackdrop.hidden);
+        document.body.classList.toggle("modal-open", Boolean(anyOpen));
+      }
+
+      function trapFocusInModal(e, modalBackdrop) {
+        if (e.key !== "Tab" || !modalBackdrop || modalBackdrop.hidden) return;
+        const focusables = Array.from(
+          modalBackdrop.querySelectorAll('button:not([disabled]), input:not([disabled]):not(.dl-honeypot), textarea:not([disabled]), [tabindex="0"]')
+        ).filter((el) => el.offsetParent !== null);
+        if (focusables.length === 0) return;
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
+
+      // -----------------------------------------------------------------------
+      // Age Gate (13歳以上確認：微グロ表現注意)
+      // -----------------------------------------------------------------------
+      function cleanupLegacyStorage() {
+        if ("indexedDB" in window) {
+          LEGACY_DBS.forEach((name) => {
+            try { indexedDB.deleteDatabase(name); } catch (_) {}
+          });
+        }
+        // 廃止した位置情報関連の古い保存データをクリーンアップ
+        LEGACY_KEYS.forEach((k) => {
+          try { localStorage.removeItem(k); } catch (_) {}
+        });
+        LEGACY_SESSION_KEYS.forEach((k) => {
+          try { sessionStorage.removeItem(k); } catch (_) {}
+        });
+      }
+
+      function checkStoredAgeConsent() {
+        try {
+          return localStorage.getItem(STORAGE_KEY_AGE_GATE) === "13plus";
+        } catch (_) {
+          return false;
+        }
+      }
+
+      function openAgeGate(showConfirm = true) {
+        if (state.appStarted && els.ageGateBackdrop.hidden) {
+          state.lastFocusedEl = document.activeElement;
+        }
+        els.ageConfirmPane.hidden = !showConfirm;
+        els.ageBlockedPane.hidden = showConfirm;
+        els.ageGateBackdrop.hidden = false;
+        syncBodyModalLock();
+        setTimeout(() => {
+          const target = showConfirm ? els.ageYesBtn : els.ageExitBtn;
+          if (target) target.focus();
+        }, 30);
+      }
+
+      function closeAgeGate() {
+        els.ageGateBackdrop.hidden = true;
+        syncBodyModalLock();
+        if (state.lastFocusedEl && typeof state.lastFocusedEl.focus === "function" && state.ageVerified) {
+          try { state.lastFocusedEl.focus(); } catch (_) {}
+          state.lastFocusedEl = null;
+        }
+      }
+
+      function startAppAfterAgeOk() {
+        state.ageVerified = true;
+        closeAgeGate();
+
+        if (!state.appStarted) {
+          state.appStarted = true;
+          initUsageTracking();
+          renderList();
+          refreshCacheStatusUI();
+          const hashMatch = window.location.hash.match(/^#work=(\d+)$/);
+          const hasDeepLink = hashMatch && state.works[parseInt(hashMatch[1], 10)];
+          if (hasDeepLink) {
+            handleHashRoute();
+          } else {
+            els.listView.hidden = false;
+          }
+        } else {
+          if (state.currentIndex === -1) {
+            els.listView.hidden = false;
+            els.viewerView.hidden = true;
+            document.body.classList.remove("mode-viewer");
+            if (state.listDirty || els.worksGrid.children.length === 0) {
+              state.listDirty = false;
+              renderList();
+            }
+          } else {
+            els.viewerView.hidden = false;
+            document.body.classList.add("mode-viewer");
+          }
+          scheduleStayUsageTimer();
+          resumeCoverQueue();
+        }
+      }
+
+      function confirmAgeYes() {
+        try { localStorage.setItem(STORAGE_KEY_AGE_GATE, "13plus"); } catch (_) {}
+        startAppAfterAgeOk();
+      }
+
+      function confirmAgeNo() {
+        state.ageVerified = false;
+        try { localStorage.removeItem(STORAGE_KEY_AGE_GATE); } catch (_) {}
+        pauseCoverQueue();
+        cleanupViewerResources();
+        state.currentIndex = -1;
+        state.lastFocusedEl = null;
+        if (window.location.hash) {
+          history.replaceState(null, "", window.location.pathname + window.location.search);
+        }
+        els.listView.hidden = true;
+        els.viewerView.hidden = true;
+        document.body.classList.remove("mode-viewer");
+        document.title = "ニャニャンガッ!!";
+        if (state.telemetryTimer) {
+          clearTimeout(state.telemetryTimer);
+          state.telemetryTimer = null;
+        }
+        openAgeGate(false);
+      }
+
+      // -----------------------------------------------------------------------
+      // Unified IndexedDB Cache (v3)
+      // -----------------------------------------------------------------------
+      function openCacheDb() {
+        if (state.dbPromise) return state.dbPromise;
+        if (!("indexedDB" in window)) return Promise.resolve(null);
+
+        state.dbPromise = new Promise((resolve) => {
+          try {
+            const req = indexedDB.open(CACHE_DB_NAME, 1);
+            req.onupgradeneeded = () => {
+              const db = req.result;
+              if (!db.objectStoreNames.contains(STORE_COVERS)) db.createObjectStore(STORE_COVERS);
+              if (!db.objectStoreNames.contains(STORE_CHAPTERS)) db.createObjectStore(STORE_CHAPTERS);
+            };
+            req.onsuccess = () => {
+              const db = req.result;
+              db.onversionchange = () => {
+                try { db.close(); } catch (_) {}
+                state.dbPromise = null;
+              };
+              resolve(db);
+            };
+            req.onerror = () => resolve(null);
+            req.onblocked = () => resolve(null);
+          } catch (_) {
+            resolve(null);
+          }
+        });
+        return state.dbPromise;
+      }
+
+      function canvasToBlobAsync(canvas, mime, quality) {
+        return new Promise((resolve) => {
+          try {
+            canvas.toBlob((blob) => resolve(blob || null), mime, quality);
+          } catch (_) {
+            resolve(null);
+          }
+        });
+      }
+
+      async function decodeImageSource(blob) {
+        if (typeof window.createImageBitmap === "function") {
+          try {
+            const bmp = await createImageBitmap(blob);
+            return {
+              source: bmp,
+              width: bmp.width,
+              height: bmp.height,
+              cleanup: () => { try { bmp.close(); } catch (_) {} }
+            };
+          } catch (_) {}
+        }
+        return new Promise((resolve, reject) => {
+          const tempUrl = URL.createObjectURL(blob);
+          const img = new Image();
+          img.onload = () => {
+            resolve({
+              source: img,
+              width: img.naturalWidth || img.width,
+              height: img.naturalHeight || img.height,
+              cleanup: () => { try { URL.revokeObjectURL(tempUrl); } catch (_) {} }
+            });
+          };
+          img.onerror = () => {
+            try { URL.revokeObjectURL(tempUrl); } catch (_) {}
+            reject(new Error("IMAGE_DECODE_FAILED"));
+          };
+          img.src = tempUrl;
+        });
+      }
+
+      async function compressCoverBlob(blob) {
+        if (!(blob instanceof Blob)) return blob;
+        if (blob.type === "image/svg+xml") return blob;
+
+        let decoded = null;
+        const canvas = document.createElement("canvas");
+        try {
+          decoded = await decodeImageSource(blob);
+          const { source, width, height } = decoded;
+          if (!width || !height) return blob;
+
+          const scale = Math.min(1, COVER_MAX_W / width, COVER_MAX_H / height);
+          const targetW = Math.max(1, Math.round(width * scale));
+          const targetH = Math.max(1, Math.round(height * scale));
+
+          canvas.width = targetW;
+          canvas.height = targetH;
+          const ctx = canvas.getContext("2d");
+          if (!ctx) return blob;
+
+          ctx.fillStyle = "#15151A";
+          ctx.fillRect(0, 0, targetW, targetH);
+          ctx.imageSmoothingEnabled = true;
+          ctx.imageSmoothingQuality = "high";
+          ctx.drawImage(source, 0, 0, targetW, targetH);
+
+          let compressed = await canvasToBlobAsync(canvas, "image/webp", COVER_WEBP_QUALITY);
+          if (!compressed || compressed.type !== "image/webp") {
+            compressed = await canvasToBlobAsync(canvas, "image/jpeg", COVER_JPEG_QUALITY);
+          }
+
+          if (compressed && compressed.size > 0) {
+            return compressed.size < blob.size ? compressed : blob;
+          }
+          return blob;
+        } catch (_) {
+          return blob;
+        } finally {
+          if (decoded && decoded.cleanup) decoded.cleanup();
+          canvas.width = 0;
+          canvas.height = 0;
+        }
+      }
+
+      async function getCachedCoverBlob(workId) {
+        const db = await openCacheDb();
+        if (!db) return null;
+        return new Promise((resolve) => {
+          try {
+            const tx = db.transaction(STORE_COVERS, "readonly");
+            const req = tx.objectStore(STORE_COVERS).get(workId);
+            req.onsuccess = () => {
+              const val = req.result;
+              if (val instanceof Blob) resolve(val);
+              else if (val && val.blob instanceof Blob) resolve(val.blob);
+              else resolve(null);
+            };
+            req.onerror = () => resolve(null);
+          } catch (_) {
+            resolve(null);
+          }
+        });
+      }
+
+      async function trimCoverStore(db) {
+        return new Promise((resolve) => {
+          try {
+            const tx = db.transaction(STORE_COVERS, "readwrite");
+            const store = tx.objectStore(STORE_COVERS);
+            const items = [];
+            const curReq = store.openCursor();
+            curReq.onsuccess = () => {
+              const c = curReq.result;
+              if (c) {
+                const ts = c.value && typeof c.value.ts === "number" ? c.value.ts : 0;
+                items.push({ key: c.key, ts });
+                c.continue();
+              } else if (items.length > COVER_MAX_ENTRIES) {
+                items.sort((a, b) => a.ts - b.ts);
+                const excess = items.length - COVER_MAX_ENTRIES;
+                for (let i = 0; i < excess; i++) store.delete(items[i].key);
+              }
+            };
+            tx.oncomplete = () => resolve();
+            tx.onerror = () => resolve();
+          } catch (_) {
+            resolve();
+          }
+        });
+      }
+
+      async function saveCachedCoverBlob(workId, blob) {
+        if (!(blob instanceof Blob)) return;
+        const db = await openCacheDb();
+        if (!db) return;
+
+        const putRecord = () => new Promise((resolve, reject) => {
+          try {
+            const tx = db.transaction(STORE_COVERS, "readwrite");
+            tx.objectStore(STORE_COVERS).put({ blob, ts: Date.now() }, workId);
+            tx.oncomplete = () => resolve();
+            tx.onerror = () => reject(tx.error || new Error("IDB_ERR"));
+            tx.onabort = () => reject(tx.error || new Error("IDB_ABORT"));
+          } catch (e) {
+            reject(e);
+          }
+        });
+
+        try {
+          await putRecord();
+          await trimCoverStore(db);
+          refreshCacheStatusUI();
+        } catch (err) {
+          if (err && (err.name === "QuotaExceededError" || err.name === "NS_ERROR_DOM_QUOTA_REACHED")) {
+            try {
+              const tx = db.transaction([STORE_CHAPTERS, STORE_COVERS], "readwrite");
+              tx.objectStore(STORE_CHAPTERS).clear();
+              await new Promise((r) => { tx.oncomplete = r; tx.onerror = r; });
+              await putRecord();
+              refreshCacheStatusUI();
+            } catch (_) {}
+          }
+        }
+      }
+
+      function putMemChapter(workId, pages, totalBytes) {
+        if (state.memChapterCache.has(workId)) state.memChapterCache.delete(workId);
+        state.memChapterCache.set(workId, { pages, totalBytes });
+        while (state.memChapterCache.size > MEM_CHAPTER_MAX) {
+          const oldestKey = state.memChapterCache.keys().next().value;
+          state.memChapterCache.delete(oldestKey);
+        }
+      }
+
+      async function getCachedChapter(workId) {
+        if (state.memChapterCache.has(workId)) {
+          const entry = state.memChapterCache.get(workId);
+          state.memChapterCache.delete(workId);
+          state.memChapterCache.set(workId, entry);
+          return entry;
+        }
+        const db = await openCacheDb();
+        if (!db) return null;
+        return new Promise((resolve) => {
+          try {
+            const tx = db.transaction(STORE_CHAPTERS, "readonly");
+            const req = tx.objectStore(STORE_CHAPTERS).get(workId);
+            req.onsuccess = () => {
+              const val = req.result;
+              if (val && Array.isArray(val.pages) && val.pages.length > 0) {
+                putMemChapter(workId, val.pages, val.totalBytes || 0);
+                touchChapterTimestamp(workId);
+                resolve({ pages: val.pages, totalBytes: val.totalBytes || 0 });
+              } else {
+                resolve(null);
+              }
+            };
+            req.onerror = () => resolve(null);
+          } catch (_) {
+            resolve(null);
+          }
+        });
+      }
+
+      async function touchChapterTimestamp(workId) {
+        const db = await openCacheDb();
+        if (!db) return;
+        try {
+          const tx = db.transaction(STORE_CHAPTERS, "readwrite");
+          const store = tx.objectStore(STORE_CHAPTERS);
+          const req = store.get(workId);
+          req.onsuccess = () => {
+            if (req.result) {
+              req.result.ts = Date.now();
+              store.put(req.result, workId);
+            }
+          };
+        } catch (_) {}
+      }
+
+      async function trimChapterStore(db) {
+        return new Promise((resolve) => {
+          try {
+            const tx = db.transaction(STORE_CHAPTERS, "readwrite");
+            const store = tx.objectStore(STORE_CHAPTERS);
+            const items = [];
+            const curReq = store.openCursor();
+            curReq.onsuccess = () => {
+              const c = curReq.result;
+              if (c) {
+                const v = c.value || {};
+                items.push({
+                  key: c.key,
+                  ts: typeof v.ts === "number" ? v.ts : 0,
+                  bytes: typeof v.totalBytes === "number" ? v.totalBytes : 0
+                });
+                c.continue();
+              } else {
+                items.sort((a, b) => b.ts - a.ts);
+                let keptBytes = 0;
+                let keptCount = 0;
+                for (let i = 0; i < items.length; i++) {
+                  const it = items[i];
+                  const overCount = keptCount >= CHAPTER_MAX_ENTRIES;
+                  const overBytes = keptCount > 0 && (keptBytes + it.bytes > CHAPTER_MAX_TOTAL_BYTES);
+                  if (overCount || overBytes) {
+                    store.delete(it.key);
+                  } else {
+                    keptCount += 1;
+                    keptBytes += it.bytes;
+                  }
+                }
+              }
+            };
+            tx.oncomplete = () => resolve();
+            tx.onerror = () => resolve();
+          } catch (_) {
+            resolve();
+          }
+        });
+      }
+
+      async function saveCachedChapter(workId, pages) {
+        if (!Array.isArray(pages) || pages.length === 0) return;
+        const totalBytes = pages.reduce((sum, p) => sum + (p.blob ? p.blob.size : 0), 0);
+        putMemChapter(workId, pages, totalBytes);
+        if (totalBytes > CHAPTER_MAX_TOTAL_BYTES) return;
+
+        const db = await openCacheDb();
+        if (!db) return;
+
+        const putChapter = () => new Promise((resolve, reject) => {
+          try {
+            const tx = db.transaction(STORE_CHAPTERS, "readwrite");
+            tx.objectStore(STORE_CHAPTERS).put({ pages, totalBytes, ts: Date.now() }, workId);
+            tx.oncomplete = () => resolve();
+            tx.onerror = () => reject(tx.error || new Error("IDB_CH_ERR"));
+            tx.onabort = () => reject(tx.error || new Error("IDB_CH_ABORT"));
+          } catch (e) {
+            reject(e);
+          }
+        });
+
+        try {
+          await putChapter();
+          await trimChapterStore(db);
+          refreshCacheStatusUI();
+        } catch (err) {
+          if (err && (err.name === "QuotaExceededError" || err.name === "NS_ERROR_DOM_QUOTA_REACHED")) {
+            try {
+              const tx = db.transaction(STORE_CHAPTERS, "readwrite");
+              tx.objectStore(STORE_CHAPTERS).clear();
+              await new Promise((r) => { tx.oncomplete = r; tx.onerror = r; });
+              await putChapter();
+              refreshCacheStatusUI();
+            } catch (_) {}
+          }
+        }
+      }
+
+      async function refreshCacheStatusUI() {
+        if (!els.cacheStatusText) return;
+        const db = await openCacheDb();
+        if (!db) {
+          els.cacheStatusText.textContent = "キャッシュ削除";
+          return;
+        }
+        try {
+          const tx = db.transaction([STORE_COVERS, STORE_CHAPTERS], "readonly");
+          const cReq = tx.objectStore(STORE_COVERS).count();
+          const chReq = tx.objectStore(STORE_CHAPTERS).count();
+          tx.oncomplete = () => {
+            const coverCnt = cReq.result || 0;
+            const chCnt = chReq.result || 0;
+            els.cacheStatusText.textContent = (coverCnt === 0 && chCnt === 0)
+              ? "キャッシュなし"
+              : `キャッシュ削除（本編${chCnt} / 表紙${coverCnt}）`;
+          };
+        } catch (_) {}
+      }
+
+      async function clearAllCaches() {
+        state.cacheEpoch += 1;
+        state.coverControllers.forEach((ctrl) => {
+          try { ctrl.abort(); } catch (_) {}
+        });
+        state.coverControllers.clear();
+        state.memChapterCache.clear();
+        state.coverUrls.forEach((url) => {
+          try { URL.revokeObjectURL(url); } catch (_) {}
+        });
+        state.coverUrls.clear();
+        state.coverFailed.clear();
+        state.coverQueued.clear();
+        state.coverQueue = [];
+
+        const db = await openCacheDb();
+        if (db) {
+          await new Promise((resolve) => {
+            try {
+              const tx = db.transaction([STORE_COVERS, STORE_CHAPTERS], "readwrite");
+              tx.objectStore(STORE_COVERS).clear();
+              tx.objectStore(STORE_CHAPTERS).clear();
+              tx.oncomplete = () => resolve();
+              tx.onerror = () => resolve();
+            } catch (_) {
+              resolve();
+            }
+          });
+        }
+        refreshCacheStatusUI();
+        renderList();
+        showToast("保存済みキャッシュをすべて削除しました");
+      }
+
+      // -----------------------------------------------------------------------
+      // Cover Registration & Lazy Extraction Queue
+      // -----------------------------------------------------------------------
+      async function registerCoverBlob(workId, rawBlob, alreadyCompressed = false, expectedEpoch = state.cacheEpoch) {
+        if (!(rawBlob instanceof Blob)) return null;
+        const finalBlob = alreadyCompressed ? rawBlob : await compressCoverBlob(rawBlob);
+        if (expectedEpoch !== state.cacheEpoch) return null;
+
+        let url = state.coverUrls.get(workId);
+        if (!url) {
+          url = URL.createObjectURL(finalBlob);
+          state.coverUrls.set(workId, url);
+        }
+        state.coverFailed.delete(workId);
+        if (!alreadyCompressed) saveCachedCoverBlob(workId, finalBlob);
+        applyCoverToRenderedCards(workId, url);
+        return url;
+      }
+
+      function applyCoverToRenderedCards(workId, url) {
+        const wraps = els.worksGrid.querySelectorAll(".work-cover-wrap");
+        wraps.forEach((wrap) => {
+          if (wrap.dataset.workId !== workId) return;
+          const existingImg = wrap.querySelector(".work-cover-img");
+          if (existingImg) {
+            if (existingImg.src !== url) existingImg.src = url;
+            return;
+          }
+          const fallback = wrap.querySelector(".cover-fallback");
+          const img = document.createElement("img");
+          img.className = "work-cover-img";
+          img.src = url;
+          img.alt = wrap.dataset.workTitle || "";
+          img.decoding = "async";
+          if (fallback) fallback.replaceWith(img);
+          else wrap.prepend(img);
+        });
+      }
+
+      function clearCoverLoadingTag(workId) {
+        const wraps = els.worksGrid.querySelectorAll(".work-cover-wrap");
+        wraps.forEach((wrap) => {
+          if (wrap.dataset.workId !== workId) return;
+          const tag = wrap.querySelector(".cover-loading-tag");
+          if (tag) tag.remove();
+          const cat = wrap.querySelector(".cover-fallback-cat");
+          if (cat) cat.classList.remove("is-pulsing");
+        });
+      }
+
+      function pauseCoverQueue() {
+        state.coverPaused = true;
+        const toRequeue = [];
+        state.coverControllers.forEach((ctrl, workId) => {
+          try { ctrl.abort(); } catch (_) {}
+          state.coverQueued.delete(workId);
+          const work = state.works.find((w) => w.id === workId);
+          if (work && !work.cover && !state.coverUrls.has(workId) && !state.coverFailed.has(workId)) {
+            toRequeue.push(work);
+          }
+        });
+        state.coverControllers.clear();
+        for (let i = toRequeue.length - 1; i >= 0; i--) {
+          const w = toRequeue[i];
+          if (!state.coverQueued.has(w.id)) {
+            state.coverQueued.add(w.id);
+            state.coverQueue.unshift(w);
+          }
+        }
+      }
+
+      function resumeCoverQueue() {
+        if (!state.ageVerified) return;
+        state.coverPaused = false;
+        processCoverQueue();
+      }
+
+      function enqueueCoverExtraction(work) {
+        if (!state.ageVerified || !work || work.cover) return;
+        if (state.coverUrls.has(work.id) || state.coverFailed.has(work.id) || state.coverQueued.has(work.id)) return;
+        state.coverQueued.add(work.id);
+        state.coverQueue.push(work);
+        processCoverQueue();
+      }
+
+      function processCoverQueue() {
+        if (state.coverPaused || !state.ageVerified) return;
+        while (state.coverActiveCount < MAX_COVER_CONCURRENCY && state.coverQueue.length > 0) {
+          const work = state.coverQueue.shift();
+          if (!work || state.coverUrls.has(work.id) || state.coverFailed.has(work.id)) {
+            if (work) state.coverQueued.delete(work.id);
+            continue;
+          }
+          state.coverActiveCount += 1;
+          extractFirstImageAsCover(work).finally(() => {
+            state.coverActiveCount -= 1;
+            state.coverQueued.delete(work.id);
+            processCoverQueue();
+          });
+        }
+      }
+
+      async function extractFirstImageAsCover(work) {
+        const epoch = state.cacheEpoch;
+        const cached = await getCachedCoverBlob(work.id);
+        if (epoch !== state.cacheEpoch) return;
+        if (cached) {
+          await registerCoverBlob(work.id, cached, true, epoch);
+          return;
+        }
+        if (state.coverPaused || !state.ageVerified) return;
+
+        const controller = new AbortController();
+        state.coverControllers.set(work.id, controller);
+
+        try {
+          const rangeResult = await tryFetchFirstImageViaRange(work.zip, controller.signal);
+          if (controller.signal.aborted || epoch !== state.cacheEpoch) return;
+          if (rangeResult) {
+            if (rangeResult.notFound) {
+              state.coverFailed.add(work.id);
+              clearCoverLoadingTag(work.id);
+              return;
+            }
+            if (rangeResult.blob) {
+              await registerCoverBlob(work.id, rangeResult.blob, false, epoch);
+              return;
+            }
+          }
+
+          const JSZipLib = await ensureJSZip();
+          if (controller.signal.aborted || epoch !== state.cacheEpoch) return;
+
+          const response = await fetchZipResponse(work.zip, controller.signal);
+          if (!response.ok) {
+            state.coverFailed.add(work.id);
+            clearCoverLoadingTag(work.id);
+            return;
+          }
+
+          const zipBuffer = await response.arrayBuffer();
+          if (controller.signal.aborted || epoch !== state.cacheEpoch) return;
+
+          const zip = await JSZipLib.loadAsync(zipBuffer);
+          if (controller.signal.aborted || epoch !== state.cacheEpoch) return;
+
+          const sortedEntries = getSortedImageEntries(zip);
+          for (let i = 0; i < sortedEntries.length; i++) {
+            if (controller.signal.aborted || epoch !== state.cacheEpoch) return;
+            const entry = sortedEntries[i];
+            let mime = detectImageMimeByExt(entry.name);
+            const u8 = await entry.async("uint8array");
+            if (!mime) mime = detectImageMimeByMagic(u8);
+            if (mime) {
+              const blob = new Blob([u8], { type: mime });
+              await registerCoverBlob(work.id, blob, false, epoch);
+              return;
+            }
+          }
+
+          state.coverFailed.add(work.id);
+          clearCoverLoadingTag(work.id);
+        } catch (_) {
+          if (controller.signal.aborted) return;
+          state.coverFailed.add(work.id);
+          clearCoverLoadingTag(work.id);
+        } finally {
+          if (state.coverControllers.get(work.id) === controller) {
+            state.coverControllers.delete(work.id);
+          }
+        }
+      }
+
+      function setupCoverObserver() {
+        if (state.coverObserver) state.coverObserver.disconnect();
+        if (!("IntersectionObserver" in window)) {
+          state.coverObserver = null;
+          return;
+        }
+        state.coverObserver = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (!entry.isIntersecting) return;
+              const wrap = entry.target;
+              const idx = parseInt(wrap.dataset.workIndex || "-1", 10);
+              const work = state.works[idx];
+              if (work) enqueueCoverExtraction(work);
+              state.coverObserver.unobserve(wrap);
+            });
+          },
+          { rootMargin: "260px 0px" }
+        );
+      }
+
+      // -----------------------------------------------------------------------
+      // Usage Status Auto-Reporter (位置情報なし・非個人統計のみ・ON/OFF対応)
+      // -----------------------------------------------------------------------
+      function getDeviceType() {
+        const ua = navigator.userAgent || "";
+        const w = window.innerWidth || screen.width || 0;
+        if (/iPad|Tablet/i.test(ua) || (w >= 640 && w <= 1024 && "ontouchstart" in window)) return "タブレット";
+        if (/iPhone|iPod|Android.*Mobile|Mobile/i.test(ua) || w < 640) return "スマホ";
+        return "PC";
+      }
+
+      function getSafeReferrerHost() {
+        if (!document.referrer) return "直接アクセス";
+        try {
+          return new URL(document.referrer).hostname || "直接アクセス";
+        } catch (_) {
+          return "直接アクセス";
+        }
+      }
+
+      function formatJstTimestamp(date = new Date()) {
+        try {
+          return new Intl.DateTimeFormat("ja-JP", {
+            timeZone: "Asia/Tokyo",
+            year: "numeric",
+            month: "2-digit",
+            day: "2-digit",
+            hour: "2-digit",
+            minute: "2-digit",
+            second: "2-digit"
+          }).format(date) + " JST";
+        } catch (_) {
+          return date.toISOString();
+        }
+      }
+
+      function scheduleStayUsageTimer() {
+        if (state.telemetryTimer) {
+          clearTimeout(state.telemetryTimer);
+          state.telemetryTimer = null;
+        }
+        if (state.telemetryEnabled && !state.telemetrySent && state.ageVerified) {
+          state.telemetryTimer = setTimeout(() => {
+            sendUsageStatus("stay_20s", false);
+          }, 20000);
+        }
+      }
+
+      function initUsageTracking() {
+        try {
+          state.telemetryEnabled = localStorage.getItem(STORAGE_KEY_TELEMETRY_OPT) !== "off";
+        } catch (_) {
+          state.telemetryEnabled = true;
+        }
+        try {
+          state.telemetrySent = sessionStorage.getItem(SESSION_KEY_TELEMETRY_SENT) === "1";
+        } catch (_) {
+          state.telemetrySent = false;
+        }
+        try {
+          const counted = sessionStorage.getItem("nyanyanga_visit_counted_v1") === "1";
+          let visits = parseInt(localStorage.getItem(STORAGE_KEY_VISITS) || "0", 10);
+          if (isNaN(visits) || visits < 0) visits = 0;
+          if (!counted) {
+            visits += 1;
+            localStorage.setItem(STORAGE_KEY_VISITS, String(visits));
+            sessionStorage.setItem("nyanyanga_visit_counted_v1", "1");
+          }
+          state.visitCount = Math.max(1, visits);
+        } catch (_) {
+          state.visitCount = 1;
+        }
+
+        updateTelemetryToggleUI();
+        scheduleStayUsageTimer();
+      }
+
+      function updateTelemetryToggleUI() {
+        if (!els.telemetryToggleBtn || !els.telemetryToggleText) return;
+        els.telemetryToggleBtn.classList.toggle("is-off", !state.telemetryEnabled);
+        els.telemetryToggleBtn.setAttribute("aria-pressed", String(state.telemetryEnabled));
+        els.telemetryToggleText.textContent = state.telemetryEnabled ? "利用状況送信：ON" : "利用状況送信：OFF";
+      }
+
+      function toggleTelemetryEnabled() {
+        state.telemetryEnabled = !state.telemetryEnabled;
+        try {
+          localStorage.setItem(STORAGE_KEY_TELEMETRY_OPT, state.telemetryEnabled ? "on" : "off");
+        } catch (_) {}
+        if (!state.telemetryEnabled && state.telemetryTimer) {
+          clearTimeout(state.telemetryTimer);
+          state.telemetryTimer = null;
+        } else if (state.telemetryEnabled) {
+          scheduleStayUsageTimer();
+        }
+        updateTelemetryToggleUI();
+        showToast(state.telemetryEnabled ? "利用状況の自動送信をONにしました" : "利用状況の自動送信をOFFにしました");
+      }
+
+      function recordOpenedWork(title) {
+        if (!title) return;
+        if (!state.openedTitles.includes(title)) {
+          state.openedTitles.push(title);
+          if (state.openedTitles.length > 30) state.openedTitles.shift();
+        }
+      }
+
+      function collectUsageSnapshot(trigger = "auto") {
+        const staySeconds = Math.max(0, Math.round((Date.now() - state.sessionStartAt) / 1000));
+        return {
+          eventType: "USAGE_STATUS",
+          trigger,
+          timestamp: formatJstTimestamp(),
+          device: getDeviceType(),
+          viewport: `${window.innerWidth || 0}x${window.innerHeight || 0}`,
+          language: navigator.language || "unknown",
+          referrerHost: getSafeReferrerHost(),
+          visitCount: state.visitCount,
+          staySeconds,
+          openedWorks: state.openedTitles.slice(),
+          readCount: state.reads.size,
+          favoriteCount: state.favorites.size,
+          activeTab: state.activeTab,
+          currentWork: state.currentIndex >= 0 && state.works[state.currentIndex]
+            ? state.works[state.currentIndex].title
+            : "一覧画面"
+        };
+      }
+
+      function sendUsageStatus(trigger = "auto", isUnloading = false) {
+        if (!state.ageVerified || !state.telemetryEnabled || state.telemetrySent) return;
+        if (window.location.protocol === "file:") return;
+
+        state.telemetrySent = true;
+        if (state.telemetryTimer) {
+          clearTimeout(state.telemetryTimer);
+          state.telemetryTimer = null;
+        }
+        try { sessionStorage.setItem(SESSION_KEY_TELEMETRY_SENT, "1"); } catch (_) {}
+
+        const snap = collectUsageSnapshot(trigger);
+        const webhook = TELEMETRY_WEBHOOK_URL.trim();
+        const endpoint = webhook || getRequestEndpoint();
+
+        const payload = webhook
+          ? snap
+          : {
+              _subject: `【ニャニャンガッ!!】【利用状況】${snap.device} / ${snap.currentWork}`,
+              _template: "table",
+              _captcha: "false",
+              "イベント種別": "USAGE_STATUS",
+              "送信タイミング": trigger,
+              "日時": snap.timestamp,
+              "端末区分": snap.device,
+              "画面サイズ": snap.viewport,
+              "言語": snap.language,
+              "参照元": snap.referrerHost,
+              "訪問回数": String(snap.visitCount),
+              "滞在秒数": `${snap.staySeconds}秒`,
+              "今回閲覧した作品": snap.openedWorks.length ? snap.openedWorks.join(" / ") : "（一覧閲覧のみ）",
+              "現在の画面": snap.currentWork,
+              "既読数": String(snap.readCount),
+              "お気に入り数": String(snap.favoriteCount),
+              "AI判定用JSON": JSON.stringify(snap)
+            };
+
+        try {
+          fetch(endpoint, {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "Accept": "application/json"
+            },
+            body: JSON.stringify(payload),
+            keepalive: Boolean(isUnloading)
+          }).catch(() => {});
+        } catch (_) {}
+      }
+
+      // -----------------------------------------------------------------------
+      // Download Request Contact Form (電話番号 or メールアドレス / AI自動判定)
+      // -----------------------------------------------------------------------
+      function normalizeContactRaw(raw) {
+        return String(raw || "")
+          .trim()
+          .replace(/[０-９]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xFEE0))
+          .replace(/[Ａ-Ｚａ-ｚ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xFEE0))
+          .replace(/[＠]/g, "@")
+          .replace(/[．。]/g, ".")
+          .replace(/[－ー―‐−]/g, "-")
+          .replace(/[＋]/g, "+")
+          .replace(/[（]/g, "(")
+          .replace(/[）]/g, ")")
+          .replace(/　/g, " ");
+      }
+
+      function detectContactInfo(rawInput) {
+        const normalized = normalizeContactRaw(rawInput);
+        if (!normalized) return { valid: false, type: "empty", label: "未入力", normalized: "" };
+        if (normalized.includes("@")) {
+          const cleanEmail = normalized.replace(/\s+/g, "");
+          const ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(cleanEmail);
+          return {
+            valid: ok,
+            type: ok ? "email" : "invalid",
+            label: ok ? "メールアドレス" : "メール形式エラー",
+            normalized: cleanEmail
+          };
+        }
+        if (/^\+?[\d\s\-()]+$/.test(normalized)) {
+          const digitsOnly = normalized.replace(/\D/g, "");
+          const ok = digitsOnly.length >= 10 && digitsOnly.length <= 15;
+          return {
+            valid: ok,
+            type: ok ? "phone" : "invalid",
+            label: ok ? "電話番号" : "桁数不足",
+            normalized: normalized.replace(/\s+/g, "")
+          };
+        }
+        return { valid: false, type: "invalid", label: "形式を確認", normalized };
+      }
+
+      function updateContactBadge() {
+        if (!els.dlContactBadge || !els.dlContactInput) return;
+        const info = detectContactInfo(els.dlContactInput.value);
+        if (info.type === "empty") {
+          els.dlContactBadge.textContent = "自動判定";
+          els.dlContactBadge.classList.remove("is-valid");
+        } else if (info.valid) {
+          els.dlContactBadge.textContent = `${info.label}を検出`;
+          els.dlContactBadge.classList.add("is-valid");
+        } else {
+          els.dlContactBadge.textContent = info.label;
+          els.dlContactBadge.classList.remove("is-valid");
+        }
+      }
+
+      function setDlStatus(message, type = "") {
+        if (!message) {
+          els.dlStatus.hidden = true;
+          els.dlStatus.textContent = "";
+          els.dlStatus.className = "dl-status";
+          return;
+        }
+        els.dlStatus.hidden = false;
+        els.dlStatus.textContent = message;
+        els.dlStatus.className = "dl-status" + (type ? " is-" + type : "");
+      }
+
+      function openDownloadModal(work) {
+        if (!work || !state.ageVerified) return;
+        state.lastFocusedEl = document.activeElement;
+        state.dlModalWork = work;
+        state.dlSubmitting = false;
+        els.dlTargetTitle.textContent = work.title;
+        els.dlSubmitBtn.disabled = false;
+        els.dlSubmitText.textContent = "申請を送信する";
+        updateContactBadge();
+        setDlStatus("");
+        els.dlModalBackdrop.hidden = false;
+        syncBodyModalLock();
+        setTimeout(() => { els.dlContactInput.focus(); }, 30);
+      }
+
+      function closeDownloadModal() {
+        els.dlModalBackdrop.hidden = true;
+        state.dlModalWork = null;
+        state.dlSubmitting = false;
+        syncBodyModalLock();
+        if (state.lastFocusedEl && typeof state.lastFocusedEl.focus === "function") {
+          try { state.lastFocusedEl.focus(); } catch (_) {}
+          state.lastFocusedEl = null;
+        }
+      }
+
+      function buildMailtoHref(work, contactInfo, name, message) {
+        const dest = _decodeVault(_ENC_DEST);
+        const snap = collectUsageSnapshot("download_mailto");
+        const subject = `【ニャニャンガッ!!】【DL申請】${work.title}`;
+        const bodyLines = [
+          "ニャニャンガッ!! ダウンロード申請・お問い合わせです。",
+          "（※AI自動判定用フォーマット）",
+          "",
+          `■ 作品タイトル：${work.title}`,
+          `■ 作品URL：${work.zip}`,
+          `■ 連絡先種別：${contactInfo.valid ? contactInfo.label : "未判定"}`,
+          `■ 連絡先：${contactInfo.normalized || "（未入力）"}`,
+          `■ お名前：${name || "匿名"}`,
+          `■ お問い合わせ内容：${message || "（なし）"}`,
+          `■ 利用状況：${snap.device} / 訪問${snap.visitCount}回目 / 既読${snap.readCount}件 / お気に入り${snap.favoriteCount}件`,
+          `■ 申請ページ：${window.location.href}`
+        ];
+        return `mailto:${dest}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyLines.join("\n"))}`;
+      }
+
+      async function handleDownloadFormSubmit(e) {
+        e.preventDefault();
+        const work = state.dlModalWork;
+        if (!work || state.dlSubmitting) return;
+
+        if (els.dlHoneyInput && els.dlHoneyInput.value.trim() !== "") {
+          setDlStatus("送信を完了しました。", "success");
+          els.dlSubmitText.textContent = "送信完了！";
+          return;
+        }
+
+        const contactInfo = detectContactInfo(els.dlContactInput.value);
+        const name = els.dlNameInput.value.trim() || "匿名";
+        const message = els.dlMessageInput.value.trim();
+
+        if (!contactInfo.valid) {
+          setDlStatus("電話番号（例：090-1234-5678）またはメールアドレス（例：mail@example.com）を正しく入力してください。", "error");
+          els.dlContactInput.focus();
+          return;
+        }
+
+        if (window.location.protocol === "file:") {
+          setDlStatus("ローカル環境（file://）からは直接送信できないため、下の「メールアプリで送る」を使うか、GitHub Pages上に公開してからお試しください。", "error");
+          return;
+        }
+
+        state.dlSubmitting = true;
+        els.dlSubmitBtn.disabled = true;
+        els.dlSubmitText.textContent = "申請を送信中…";
+        setDlStatus("AI自動判定用の申請データを送信しています…");
+
+        const usageSnap = collectUsageSnapshot("download_request");
+        const aiPayload = {
+          eventType: "DOWNLOAD_REQUEST",
+          submittedAt: usageSnap.timestamp,
+          workTitle: work.title,
+          workZipUrl: work.zip,
+          contactType: contactInfo.type,
+          contactValue: contactInfo.normalized,
+          applicantName: name,
+          message: message || "",
+          usage: usageSnap
+        };
+
+        const bodyObj = {
+          _subject: `【ニャニャンガッ!!】【DL申請】${work.title}（${contactInfo.label}）`,
+          _template: "table",
+          _captcha: "false",
+          "イベント種別": "DOWNLOAD_REQUEST",
+          "作品タイトル": work.title,
+          "作品ZIP_URL": work.zip,
+          "連絡先種別": contactInfo.label,
+          "連絡先": contactInfo.normalized,
+          "お名前": name,
+          "お問い合わせ内容": message || "（なし）",
+          "利用状況サマリー": `${usageSnap.device} (${usageSnap.viewport}) / 訪問${usageSnap.visitCount}回目 / 滞在${usageSnap.staySeconds}秒 / 既読${usageSnap.readCount} / お気に入り${usageSnap.favoriteCount}`,
+          "今回閲覧した作品": usageSnap.openedWorks.length ? usageSnap.openedWorks.join(" / ") : "（未閲覧）",
+          "申請ページURL": window.location.href,
+          "AI判定用JSON": JSON.stringify(aiPayload)
+        };
+
+        if (contactInfo.type === "email") bodyObj._replyto = contactInfo.normalized;
+
+        const reqCtrl = new AbortController();
+        const reqTimeout = setTimeout(() => reqCtrl.abort(), 12000);
+        try {
+          const res = await fetch(getRequestEndpoint(), {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "Accept": "application/json"
+            },
+            body: JSON.stringify(bodyObj),
+            signal: reqCtrl.signal
+          });
+
+          const data = await res.json().catch(() => ({}));
+          if (!res.ok || data.success === "false" || data.success === false) {
+            throw new Error(data.message || `HTTP ${res.status}`);
+          }
+
+          state.telemetrySent = true;
+          try { sessionStorage.setItem(SESSION_KEY_TELEMETRY_SENT, "1"); } catch (_) {}
+
+          setDlStatus(`申請を送信しました！「${work.title}」の申請（${contactInfo.label}：${contactInfo.normalized}）はAIが自動判定して対応します。`, "success");
+          els.dlMessageInput.value = "";
+          els.dlSubmitText.textContent = "送信完了！";
+          showToast("ダウンロード申請を送信しました！");
+        } catch (err) {
+          const isTimeout = err && err.name === "AbortError";
+          setDlStatus(
+            isTimeout
+              ? "送信がタイムアウトしました。通信状況を確認するか、下の「メールアプリで送る」から申請してください。"
+              : "直接送信に失敗しました（通信環境やブロック設定の影響）。下の「メールアプリで送る」ボタンからそのまま申請できます！",
+            "error"
+          );
+          els.dlSubmitBtn.disabled = false;
+          els.dlSubmitText.textContent = "申請を送信する";
+        } finally {
+          clearTimeout(reqTimeout);
+          state.dlSubmitting = false;
+        }
+      }
+
+      // -----------------------------------------------------------------------
+      // Data Initialization & List Rendering
+      // -----------------------------------------------------------------------
+      function initWorks() {
+        state.works = (Array.isArray(WORKS) ? WORKS : [])
+          .map((item) => (typeof item === "string" ? { zip: item, cover: "" } : item))
+          .filter((item) => item && typeof item.zip === "string" && item.zip.trim() !== "")
+          .map((item, idx) => {
+            const zip = item.zip.trim();
+            return {
+              index: idx,
+              id: normalizeKey(zip),
+              zip,
+              cover: typeof item.cover === "string" ? item.cover.trim() : "",
+              title: extractTitleFromZipUrl(zip)
+            };
+          });
+      }
+
+      function getFilteredWorks(tab = state.activeTab) {
+        if (tab === "fav") return state.works.filter((w) => state.favorites.has(w.id));
+        if (tab === "unread") return state.works.filter((w) => !state.reads.has(w.id));
+        return state.works;
+      }
+
+      function updateCounts() {
+        const total = state.works.length;
+        const favCount = state.works.filter((w) => state.favorites.has(w.id)).length;
+        const unreadCount = state.works.filter((w) => !state.reads.has(w.id)).length;
+        els.headerTotalNum.textContent = String(total);
+        els.countAll.textContent = String(total);
+        els.countFav.textContent = String(favCount);
+        els.countUnread.textContent = String(unreadCount);
+      }
+
+      function createFallbackCover(title, showLoadingTag = false) {
+        const isPureNum = /^\d{1,3}$/.test(String(title).trim());
+        const wrap = document.createElement("div");
+        wrap.className = "cover-fallback";
+        wrap.innerHTML = `
+          <svg class="cover-fallback-paws" viewBox="0 0 200 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <use href="#ico-paw" x="12" y="18" width="42" height="42" fill="#FF1F8F"></use>
+            <use href="#ico-paw" x="142" y="66" width="46" height="46" fill="#FF1F8F"></use>
+            <use href="#ico-paw" x="18" y="212" width="50" height="50" fill="#FF1F8F"></use>
+            <use href="#ico-paw" x="134" y="232" width="40" height="40" fill="#FF1F8F"></use>
+          </svg>
+          <svg class="cover-fallback-cat${showLoadingTag ? " is-pulsing" : ""}" viewBox="0 0 128 128" aria-hidden="true">
+            <use href="#ico-cat-main"></use>
+          </svg>
+          <div class="cover-fallback-title${isPureNum ? " is-num-title" : ""}">${escapeHtml(title)}</div>
+          ${showLoadingTag ? '<span class="cover-loading-tag">表紙読込中…</span>' : ""}
+        `;
+        return wrap;
+      }
+
+      function renderList() {
+        updateCounts();
+        setupCoverObserver();
+        const items = getFilteredWorks();
+        els.worksGrid.innerHTML = "";
+
+        if (state.works.length === 0) {
+          els.worksGrid.hidden = true;
+          els.emptyState.hidden = false;
+          els.emptyState.innerHTML = `
+            <div class="empty-cat">
+              <svg width="112" height="112" aria-hidden="true"><use href="#ico-cat-main"></use></svg>
+            </div>
+            <h2 class="empty-title">まだ作品が登録されていません！</h2>
+            <p class="empty-desc">
+              このHTMLファイルの中にある <strong>WORKS</strong> に、GitHub上のZIPファイルのURLを追加すると自動で一覧に並びます（表紙はZIPの1枚目が自動で表示されます）。
+            </p>
+            <pre class="empty-code">const WORKS = [
+  { zip: "https://user.github.io/repo/1" }
+];</pre>
+          `;
+          return;
+        }
+
+        if (items.length === 0) {
+          els.worksGrid.hidden = true;
+          els.emptyState.hidden = false;
+          const isFavTab = state.activeTab === "fav";
+          els.emptyState.innerHTML = `
+            <div class="empty-cat">
+              <svg width="112" height="112" aria-hidden="true"><use href="#ico-cat-sad"></use></svg>
+            </div>
+            <h2 class="empty-title">${isFavTab ? "お気に入りはまだ0件です" : "未読の作品はありません！"}</h2>
+            <p class="empty-desc">
+              ${isFavTab
+                ? "作品の右上にある肉球ボタンをタップすると、ここにお気に入りがまとまります。"
+                : "すべての作品が既読になっています。読破おつかれさま！"}
+            </p>
+            <button type="button" class="empty-action-btn" id="resetTabBtn">すべての作品を見る</button>
+          `;
+          const resetBtn = document.getElementById("resetTabBtn");
+          if (resetBtn) resetBtn.addEventListener("click", () => setActiveTab("all"));
+          return;
+        }
+
+        els.emptyState.hidden = true;
+        els.worksGrid.hidden = false;
+
+        const frag = document.createDocumentFragment();
+        const toObserve = [];
+
+        items.forEach((work) => {
+          const isFav = state.favorites.has(work.id);
+          const isRead = state.reads.has(work.id);
+
+          const card = document.createElement("article");
+          card.className = "work-card";
+          card.setAttribute("role", "button");
+          card.setAttribute("tabindex", "0");
+          card.setAttribute("aria-label", `${work.title} を読む`);
+
+          const coverWrap = document.createElement("div");
+          coverWrap.className = "work-cover-wrap";
+          coverWrap.dataset.workId = work.id;
+          coverWrap.dataset.workIndex = String(work.index);
+          coverWrap.dataset.workTitle = work.title;
+
+          const cachedCoverUrl = state.coverUrls.get(work.id);
+
+          if (work.cover) {
+            const img = document.createElement("img");
+            img.className = "work-cover-img";
+            img.alt = work.title;
+            img.loading = "lazy";
+            img.decoding = "async";
+            img.addEventListener("error", () => {
+              const shouldExtract = !state.coverFailed.has(work.id);
+              img.replaceWith(createFallbackCover(work.title, shouldExtract));
+              if (shouldExtract) enqueueCoverExtraction({ ...work, cover: "" });
+            });
+            img.src = work.cover;
+            coverWrap.appendChild(img);
+          } else if (cachedCoverUrl) {
+            const img = document.createElement("img");
+            img.className = "work-cover-img";
+            img.src = cachedCoverUrl;
+            img.alt = work.title;
+            img.decoding = "async";
+            coverWrap.appendChild(img);
+          } else {
+            const canTryExtract = !state.coverFailed.has(work.id);
+            coverWrap.appendChild(createFallbackCover(work.title, canTryExtract));
+            if (canTryExtract) toObserve.push({ wrap: coverWrap, work });
+          }
+
+          if (isRead) {
+            const badge = document.createElement("span");
+            badge.className = "read-badge";
+            badge.innerHTML = `<svg width="12" height="12" aria-hidden="true"><use href="#ico-check"></use></svg><span>既読</span>`;
+            coverWrap.appendChild(badge);
+          }
+
+          const favBtn = document.createElement("button");
+          favBtn.type = "button";
+          favBtn.className = "fav-btn" + (isFav ? " is-fav" : "");
+          favBtn.setAttribute("aria-label", isFav ? "お気に入りから外す" : "お気に入りに追加");
+          favBtn.setAttribute("aria-pressed", String(isFav));
+          favBtn.innerHTML = `<svg aria-hidden="true"><use href="#ico-paw"></use></svg>`;
+          favBtn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            toggleFavorite(work.id);
+          });
+          coverWrap.appendChild(favBtn);
+
+          const dlBtn = document.createElement("button");
+          dlBtn.type = "button";
+          dlBtn.className = "card-dl-btn";
+          dlBtn.setAttribute("aria-label", `${work.title} のダウンロード申請`);
+          dlBtn.title = "ダウンロード申請";
+          dlBtn.innerHTML = `<svg aria-hidden="true"><use href="#ico-download"></use></svg>`;
+          dlBtn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            openDownloadModal(work);
+          });
+          coverWrap.appendChild(dlBtn);
+
+          const meta = document.createElement("div");
+          meta.className = "work-meta";
+          meta.innerHTML = `<h2 class="work-title">${escapeHtml(work.title)}</h2><svg class="work-meta-paw" aria-hidden="true"><use href="#ico-paw"></use></svg>`;
+
+          card.appendChild(coverWrap);
+          card.appendChild(meta);
+
+          const openThis = () => {
+            const visibleIndices = getFilteredWorks().map((w) => w.index);
+            openWork(work.index, visibleIndices, true);
+          };
+
+          card.addEventListener("click", openThis);
+          card.addEventListener("keydown", (e) => {
+            if (e.target !== card) return;
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              openThis();
+            }
+          });
+
+          frag.appendChild(card);
+        });
+
+        els.worksGrid.appendChild(frag);
+
+        toObserve.forEach(({ wrap, work }) => {
+          if (state.coverObserver) state.coverObserver.observe(wrap);
+          else enqueueCoverExtraction(work);
+        });
+      }
+
+      function setActiveTab(tab) {
+        state.activeTab = tab;
+        els.tabBtns.forEach((btn) => {
+          const active = btn.dataset.tab === tab;
+          btn.classList.toggle("is-active", active);
+          btn.setAttribute("aria-pressed", String(active));
+        });
+        renderList();
+      }
+
+      // -----------------------------------------------------------------------
+      // Favorite & Read State
+      // -----------------------------------------------------------------------
+      function toggleFavorite(workId) {
+        const nowFav = !state.favorites.has(workId);
+        if (nowFav) {
+          state.favorites.add(workId);
+          showToast("お気に入りに追加しました");
+        } else {
+          state.favorites.delete(workId);
+          showToast("お気に入りを解除しました");
+        }
+        saveSet(STORAGE_KEY_FAV, state.favorites);
+        syncViewerStatusButtons();
+        if (state.currentIndex === -1) renderList();
+        else state.listDirty = true;
+      }
+
+      function toggleRead(workId) {
+        const nowRead = !state.reads.has(workId);
+        if (nowRead) {
+          state.reads.add(workId);
+          showToast("既読にしました");
+        } else {
+          state.reads.delete(workId);
+          showToast("未読に戻しました");
+        }
+        saveSet(STORAGE_KEY_READ, state.reads);
+        syncViewerStatusButtons();
+        if (state.currentIndex === -1) renderList();
+        else state.listDirty = true;
+      }
+
+      function syncViewerStatusButtons() {
+        if (state.currentIndex < 0 || !state.works[state.currentIndex]) return;
+        const work = state.works[state.currentIndex];
+        const isFav = state.favorites.has(work.id);
+        const isRead = state.reads.has(work.id);
+
+        els.viewerFavBtn.classList.toggle("is-active", isFav);
+        els.viewerFavBtn.setAttribute("aria-pressed", String(isFav));
+
+        els.viewerReadBtn.classList.toggle("is-active", isRead);
+        els.viewerReadBtn.setAttribute("aria-pressed", String(isRead));
+        els.viewerReadText.textContent = isRead ? "既読" : "未読";
+
+        els.endReadText.textContent = isRead ? "既読を解除" : "既読にする";
+        els.endReadBtn.className = isRead ? "btn-pink" : "btn-dark";
+        els.endFavText.textContent = isFav ? "お気に入り済み" : "お気に入り";
+        els.endFavBtn.className = isFav ? "btn-pink" : "btn-dark";
+      }
+
+      // -----------------------------------------------------------------------
+      // Viewer Lifecycle, Instant Lossless Cache & Progressive Parallel Unzip
+      // -----------------------------------------------------------------------
+      function setStreamIndicator(visible, done = 0, total = 0) {
+        state.isStreaming = Boolean(visible && total > 0);
+        if (!state.isStreaming) {
+          els.streamPill.hidden = true;
+          if (els.streamMoreRow) els.streamMoreRow.hidden = true;
+          els.viewerRailFill.classList.remove("is-streaming");
+          updateReadingRail();
+          return;
+        }
+        const pct = Math.min(100, Math.round((done / total) * 100));
+        els.viewerRail.hidden = false;
+        els.viewerRailFill.classList.add("is-streaming");
+        els.viewerRailFill.style.width = pct + "%";
+        els.streamPill.hidden = false;
+        els.streamPill.textContent = `原画を展開中 ${done} / ${total}`;
+        if (els.streamMoreRow) {
+          els.streamMoreRow.hidden = false;
+          els.streamMoreRow.textContent = `残りのページを展開中… (${done} / ${total})`;
+        }
+      }
+
+      function updateReadingRail() {
+        if (els.viewerView.hidden || els.pagesStage.hidden) {
+          els.viewerRail.hidden = true;
+          els.viewerRailFill.style.width = "0%";
+          return;
+        }
+        if (state.isStreaming) return;
+        const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        const pct = Math.max(0, Math.min(100, Math.round((window.scrollY / maxScroll) * 100)));
+        els.viewerRail.hidden = false;
+        els.viewerRailFill.style.width = pct + "%";
+      }
+
+      function cleanupViewerResources() {
+        if (state.abortController) {
+          state.abortController.abort();
+          state.abortController = null;
+        }
+        state.objectUrls.forEach((url) => {
+          try { URL.revokeObjectURL(url); } catch (_) {}
+        });
+        state.objectUrls = [];
+        els.pagesStage.innerHTML = "";
+        state.viewerReady = false;
+        els.viewerFooter.hidden = true;
+        setStreamIndicator(false);
+        state.totalPages = 0;
+        state.currentPage = 0;
+        updatePageCounter(0, 0);
+      }
+
+      function updatePageCounter(current, total) {
+        els.pageCounter.textContent = `${current} / ${total}`;
+      }
+
+      function setProgress(percent, subText, indeterminate = false) {
+        els.loadingSub.textContent = subText;
+        if (indeterminate) {
+          els.progressFill.classList.add("is-indeterminate");
+          els.progressPercent.textContent = "…";
+          els.progressTrack.removeAttribute("aria-valuenow");
+        } else {
+          const clamped = Math.max(0, Math.min(100, Math.round(percent)));
+          els.progressFill.classList.remove("is-indeterminate");
+          els.progressFill.style.width = clamped + "%";
+          els.progressPercent.textContent = clamped + "%";
+          els.progressTrack.setAttribute("aria-valuenow", String(clamped));
+        }
+      }
+
+      function showViewerSection(section) {
+        els.viewerLoading.hidden = section !== "loading";
+        els.viewerError.hidden = section !== "error";
+        els.pagesStage.hidden = section !== "pages";
+        els.viewerFooter.hidden = section !== "pages" || !state.viewerReady;
+        els.viewerRail.hidden = section !== "pages";
+      }
+
+      function getNextWork() {
+        if (state.currentIndex < 0) return null;
+        const order = state.navigationOrder.length ? state.navigationOrder : state.works.map((w) => w.index);
+        const pos = order.indexOf(state.currentIndex);
+        if (pos >= 0 && pos + 1 < order.length) return state.works[order[pos + 1]] || null;
+        if (state.currentIndex + 1 < state.works.length) return state.works[state.currentIndex + 1] || null;
+        return null;
+      }
+
+      function setupEndFooter() {
+        const nextWork = getNextWork();
+        if (nextWork) {
+          els.nextWorkBtn.hidden = false;
+          els.nextWorkTitle.textContent = nextWork.title;
+          els.viewerEndLabel.textContent = "最後まで読み終えました！";
+        } else {
+          els.nextWorkBtn.hidden = true;
+          els.viewerEndLabel.textContent = "このリストの最後の作品です！";
+        }
+      }
+
+      function showError(message, hints) {
+        els.errorMsg.textContent = message;
+        els.errorHints.innerHTML = hints.map((h) => `<li>${escapeHtml(h)}</li>`).join("");
+        showViewerSection("error");
+      }
+
+      function createMangaPageImg(blob, workTitle, pageNum) {
+        const objUrl = URL.createObjectURL(blob);
+        state.objectUrls.push(objUrl);
+        const img = document.createElement("img");
+        img.className = "manga-page";
+        img.src = objUrl;
+        img.alt = `${workTitle} - ${pageNum}ページ`;
+        img.decoding = "async";
+        img.dataset.page = String(pageNum);
+        img.addEventListener("load", () => { onViewerScroll(); }, { once: true });
+        img.addEventListener("error", () => {
+          const slot = document.createElement("div");
+          slot.className = "manga-page-slot";
+          slot.dataset.page = String(pageNum);
+          slot.textContent = `${pageNum}ページを表示できませんでした（破損または非対応形式）`;
+          img.replaceWith(slot);
+          onViewerScroll();
+        }, { once: true });
+        return img;
+      }
+
+      async function loadWorkZip(work) {
+        cleanupViewerResources();
+        showViewerSection("loading");
+        setProgress(0, "キャッシュを確認しています…", false);
+
+        const epoch = state.cacheEpoch;
+        const controller = new AbortController();
+        state.abortController = controller;
+
+        try {
+          const cachedChapter = await getCachedChapter(work.id);
+          if (controller.signal.aborted) return;
+
+          if (cachedChapter && cachedChapter.pages.length > 0) {
+            const frag = document.createDocumentFragment();
+            cachedChapter.pages.forEach((item, idx) => {
+              frag.appendChild(createMangaPageImg(item.blob, work.title, idx + 1));
+            });
+            els.pagesStage.innerHTML = "";
+            els.pagesStage.appendChild(frag);
+            state.totalPages = cachedChapter.pages.length;
+            state.currentPage = 1;
+            state.viewerReady = true;
+            updatePageCounter(1, state.totalPages);
+            setupEndFooter();
+            showViewerSection("pages");
+            window.scrollTo(0, 0);
+            updateReadingRail();
+            showToast("解凍済みキャッシュから原画を即表示しました");
+            return;
+          }
+
+          setProgress(5, "ZIPファイルをダウンロードしています…", false);
+          let JSZipLib;
+          try {
+            JSZipLib = await ensureJSZip();
+          } catch (_) {
+            showError("ZIP解凍ライブラリ（JSZip）の読み込みに失敗しました。", [
+              "インターネット接続がオフラインになっていないか確認してください。",
+              "広告ブロッカーやネットワーク制限でCDNがブロックされていないか確認してください。"
+            ]);
+            return;
+          }
+
+          if (controller.signal.aborted) return;
+
+          let response;
+          try {
+            response = await fetchZipResponse(work.zip, controller.signal);
+          } catch (_) {
+            if (controller.signal.aborted) return;
+            showError("ZIPファイルの取得時に通信エラーが発生しました。", [
+              "GitHub Releases のURLや Private リポジトリのURLは CORS 制限で直接読み込めません。",
+              "公開リポジトリの GitHub Pages URL または raw.githubusercontent.com のURLになっているか確認してください。",
+              "URLのスペルミスやネットワーク接続もあわせて確認してください。"
+            ]);
+            return;
+          }
+
+          if (!response.ok) {
+            const status = response.status;
+            const hints = status === 404
+              ? [
+                  "指定したURLにZIPファイルが見つかりません（404 Not Found）。",
+                  "ファイル名の大文字・小文字やフォルダ階層、ブランチ名（main / master）が合っているか確認してください。"
+                ]
+              : [
+                  `サーバーから HTTP ${status} が返されました。`,
+                  "リポジトリが Public（公開）になっているか、URLが正しいか確認してください。"
+                ];
+            showError(`ダウンロードに失敗しました（HTTP ${status}）。`, hints);
+            return;
+          }
+
+          const totalBytes = parseInt(response.headers.get("Content-Length") || "0", 10);
+          let zipBuffer;
+
+          if (response.body && typeof response.body.getReader === "function") {
+            const reader = response.body.getReader();
+            const chunks = [];
+            let loadedBytes = 0;
+
+            while (true) {
+              const { done, value } = await reader.read();
+              if (done) break;
+              if (controller.signal.aborted) {
+                reader.cancel().catch(() => {});
+                return;
+              }
+              chunks.push(value);
+              loadedBytes += value.byteLength;
+
+              if (totalBytes > 0) {
+                const dlRatio = Math.min(1, loadedBytes / totalBytes);
+                setProgress(dlRatio * 75, `ダウンロード中… (${formatMB(loadedBytes)} / ${formatMB(totalBytes)})`, false);
+              } else {
+                setProgress(0, `ダウンロード中… (${formatMB(loadedBytes)})`, true);
+              }
+            }
+
+            const merged = new Uint8Array(loadedBytes);
+            let offset = 0;
+            for (const chunk of chunks) {
+              merged.set(chunk, offset);
+              offset += chunk.byteLength;
+            }
+            zipBuffer = merged.buffer;
+          } else {
+            setProgress(0, "ZIPファイルをダウンロードしています…", true);
+            zipBuffer = await response.arrayBuffer();
+          }
+
+          if (controller.signal.aborted) return;
+
+          setProgress(78, "ZIPを解析しています…", false);
+          let zip;
+          try {
+            zip = await JSZipLib.loadAsync(zipBuffer);
+          } catch (_) {
+            showError("ファイルが正しいZIP形式ではないようです。", [
+              "GitHubの通常ページURL（/blob/main/...）ではなく、生のZIP URL（raw.githubusercontent.com や GitHub Pages）を指定してください。",
+              "ZIPファイル自体が破損していないか確認してください。"
+            ]);
+            return;
+          }
+
+          if (controller.signal.aborted) return;
+
+          const entriesToExtract = getSortedImageEntries(zip);
+          if (entriesToExtract.length === 0) {
+            showError("ZIPの中に画像ファイルが見つかりませんでした。", [
+              "ZIPの中に JPG / PNG / WebP / GIF などの画像が入っているか確認してください。"
+            ]);
+            return;
+          }
+
+          const totalCandidates = entriesToExtract.length;
+          const extractedPages = [];
+          let viewerRevealed = false;
+          let savedCoverFromViewer = false;
+
+          els.pagesStage.innerHTML = "";
+          setupEndFooter();
+
+          for (let start = 0; start < totalCandidates; start += EXTRACT_BATCH_SIZE) {
+            if (controller.signal.aborted) return;
+            const batchEntries = entriesToExtract.slice(start, start + EXTRACT_BATCH_SIZE);
+
+            const batchResults = await Promise.all(
+              batchEntries.map(async (entry) => {
+                let mime = detectImageMimeByExt(entry.name);
+                const u8 = await entry.async("uint8array");
+                if (!mime) mime = detectImageMimeByMagic(u8);
+                if (!mime) return null;
+                return { blob: new Blob([u8], { type: mime }), name: entry.name };
+              })
+            );
+
+            if (controller.signal.aborted) return;
+
+            const frag = document.createDocumentFragment();
+            batchResults.forEach((res) => {
+              if (!res) return;
+              extractedPages.push(res);
+              const pageNum = extractedPages.length;
+
+              if (!savedCoverFromViewer && !work.cover && !state.coverUrls.has(work.id)) {
+                savedCoverFromViewer = true;
+                registerCoverBlob(work.id, res.blob, false, epoch);
+              }
+
+              frag.appendChild(createMangaPageImg(res.blob, work.title, pageNum));
+            });
+
+            if (frag.childNodes.length > 0) {
+              els.pagesStage.appendChild(frag);
+              state.totalPages = extractedPages.length;
+
+              if (!viewerRevealed) {
+                viewerRevealed = true;
+                state.currentPage = 1;
+                updatePageCounter(1, state.totalPages);
+                showViewerSection("pages");
+                window.scrollTo(0, 0);
+              } else {
+                updatePageCounter(state.currentPage || 1, state.totalPages);
+              }
+            }
+
+            const processedCount = Math.min(totalCandidates, start + batchEntries.length);
+            if (!viewerRevealed) {
+              const pct = 78 + (processedCount / totalCandidates) * 22;
+              setProgress(pct, `原画を展開中… (${processedCount} / ${totalCandidates})`, false);
+            } else if (processedCount < totalCandidates) {
+              setStreamIndicator(true, processedCount, totalCandidates);
+            } else {
+              setStreamIndicator(false);
+            }
+          }
+
+          if (controller.signal.aborted) return;
+          setStreamIndicator(false);
+
+          if (extractedPages.length === 0) {
+            showError("ZIPの中に表示できる画像が見つかりませんでした。", [
+              "対応形式（JPG / PNG / WebP / GIF / AVIF / BMP）の画像ファイルか確認してください。",
+              "パスワード付きZIPはブラウザ上で解凍できません。"
+            ]);
+            return;
+          }
+
+          state.viewerReady = true;
+          els.viewerFooter.hidden = false;
+
+          if (epoch === state.cacheEpoch) {
+            saveCachedChapter(work.id, extractedPages);
+          }
+          recalculateCurrentPage();
+        } catch (err) {
+          if (controller.signal.aborted) return;
+          setStreamIndicator(false);
+          showError("予期しないエラーが発生しました。", [
+            err && err.message ? err.message : "時間をおいて再試行してください。"
+          ]);
+        }
+      }
+
+      function openWork(index, navOrder = null, pushHash = true) {
+        if (!state.ageVerified) return;
+        const work = state.works[index];
+        if (!work) return;
+
+        if (state.currentIndex === -1 && !els.listView.hidden) {
+          state.listScrollY = window.scrollY || 0;
+        }
+        pauseCoverQueue();
+        state.currentIndex = index;
+        if (Array.isArray(navOrder) && navOrder.length > 0) {
+          state.navigationOrder = navOrder;
+        } else if (state.navigationOrder.length === 0) {
+          state.navigationOrder = state.works.map((w) => w.index);
+        }
+
+        recordOpenedWork(work.title);
+        document.body.classList.add("mode-viewer");
+        els.listView.hidden = true;
+        els.viewerView.hidden = false;
+        els.viewerTitle.textContent = work.title;
+        document.title = `${work.title} | ニャニャンガッ!!`;
+        syncViewerStatusButtons();
+        window.scrollTo(0, 0);
+
+        if (pushHash) {
+          const targetHash = `#work=${index}`;
+          if (window.location.hash !== targetHash) {
+            history.pushState({ workIndex: index }, "", targetHash);
+          }
+        }
+
+        loadWorkZip(work);
+      }
+
+      function closeViewer(updateHash = true) {
+        cleanupViewerResources();
+        state.currentIndex = -1;
+        document.body.classList.remove("mode-viewer");
+        els.viewerView.hidden = true;
+        if (state.ageVerified) els.listView.hidden = false;
+        document.title = "ニャニャンガッ!!";
+        if (state.ageVerified && (state.listDirty || els.worksGrid.children.length === 0)) {
+          state.listDirty = false;
+          renderList();
+        }
+        resumeCoverQueue();
+        const restoreY = state.listScrollY || 0;
+        requestAnimationFrame(() => window.scrollTo(0, restoreY));
+
+        if (updateHash && window.location.hash) {
+          history.pushState(null, "", window.location.pathname + window.location.search);
+        }
+      }
+
+      // -----------------------------------------------------------------------
+      // Scroll Page Counter & Reading Progress Bar
+      // -----------------------------------------------------------------------
+      function recalculateCurrentPage() {
+        state.scrollRaf = null;
+        if (els.viewerView.hidden || els.pagesStage.hidden || state.totalPages === 0) return;
+
+        const pages = els.pagesStage.children;
+        if (!pages.length) return;
+
+        const topbarEl = document.querySelector(".viewer-topbar");
+        const topbarH = topbarEl ? topbarEl.offsetHeight : 58;
+        const viewportAnchor = topbarH + window.innerHeight * 0.35;
+        let current = 1;
+
+        for (let i = 0; i < pages.length; i++) {
+          const rect = pages[i].getBoundingClientRect();
+          if (rect.top <= viewportAnchor) current = i + 1;
+          else break;
+        }
+
+        const nearBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24;
+        if (nearBottom) current = state.totalPages;
+
+        if (current !== state.currentPage) {
+          state.currentPage = current;
+          updatePageCounter(current, state.totalPages);
+        }
+
+        updateReadingRail();
+      }
+
+      function onViewerScroll() {
+        if (els.viewerView.hidden || state.scrollRaf !== null) return;
+        state.scrollRaf = window.requestAnimationFrame(recalculateCurrentPage);
+      }
+
+      // -----------------------------------------------------------------------
+      // Routing & Events
+      // -----------------------------------------------------------------------
+      function handleHashRoute() {
+        if (!state.ageVerified) return;
+        const match = window.location.hash.match(/^#work=(\d+)$/);
+        if (match) {
+          const idx = parseInt(match[1], 10);
+          if (state.works[idx]) {
+            if (state.currentIndex !== idx) openWork(idx, null, false);
+            return;
+          }
+        }
+        if (state.currentIndex !== -1) closeViewer(false);
+      }
+
+      function bindEvents() {
+        els.ageYesBtn.addEventListener("click", confirmAgeYes);
+        els.ageNoBtn.addEventListener("click", confirmAgeNo);
+        els.ageRetryChoiceBtn.addEventListener("click", () => openAgeGate(true));
+        els.ageExitBtn.addEventListener("click", () => {
+          if (window.history.length > 1) {
+            window.history.back();
+          } else {
+            showToast("ブラウザのタブを閉じて終了してください");
+          }
+        });
+        els.ageReviewBtn.addEventListener("click", () => openAgeGate(true));
+
+        els.tabBtns.forEach((btn) => {
+          btn.addEventListener("click", () => setActiveTab(btn.dataset.tab));
+        });
+
+        els.brandHome.addEventListener("click", () => {
+          setActiveTab("all");
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+        els.brandHome.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            setActiveTab("all");
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }
+        });
+
+        els.cacheClearBtn.addEventListener("click", () => clearAllCaches());
+        els.telemetryToggleBtn.addEventListener("click", () => toggleTelemetryEnabled());
+
+        els.viewerBackBtn.addEventListener("click", () => closeViewer(true));
+        els.errorBackBtn.addEventListener("click", () => closeViewer(true));
+        els.endListBtn.addEventListener("click", () => closeViewer(true));
+
+        els.retryBtn.addEventListener("click", () => {
+          if (state.currentIndex >= 0 && state.works[state.currentIndex]) {
+            loadWorkZip(state.works[state.currentIndex]);
+          }
+        });
+
+        els.viewerReadBtn.addEventListener("click", () => {
+          if (state.currentIndex >= 0) toggleRead(state.works[state.currentIndex].id);
+        });
+        els.endReadBtn.addEventListener("click", () => {
+          if (state.currentIndex >= 0) toggleRead(state.works[state.currentIndex].id);
+        });
+
+        els.viewerFavBtn.addEventListener("click", () => {
+          if (state.currentIndex >= 0) toggleFavorite(state.works[state.currentIndex].id);
+        });
+        els.endFavBtn.addEventListener("click", () => {
+          if (state.currentIndex >= 0) toggleFavorite(state.works[state.currentIndex].id);
+        });
+
+        const openCurrentDownload = () => {
+          if (state.currentIndex >= 0 && state.works[state.currentIndex]) {
+            openDownloadModal(state.works[state.currentIndex]);
+          }
+        };
+        els.viewerDlBtn.addEventListener("click", openCurrentDownload);
+        els.endDlBtn.addEventListener("click", openCurrentDownload);
+
+        els.dlModalCloseBtn.addEventListener("click", closeDownloadModal);
+        els.dlModalBackdrop.addEventListener("click", (e) => {
+          if (e.target === els.dlModalBackdrop) closeDownloadModal();
+        });
+        els.dlContactInput.addEventListener("input", updateContactBadge);
+        els.dlForm.addEventListener("submit", handleDownloadFormSubmit);
+        els.dlMailtoBtn.addEventListener("click", () => {
+          const work = state.dlModalWork;
+          if (!work) return;
+          const contactInfo = detectContactInfo(els.dlContactInput.value);
+          if (!contactInfo.valid) {
+            setDlStatus("電話番号またはメールアドレスを入力するとスムーズに送信できます（そのまま起動もできます）。");
+          }
+          const href = buildMailtoHref(
+            work,
+            contactInfo,
+            els.dlNameInput.value.trim(),
+            els.dlMessageInput.value.trim()
+          );
+          window.location.href = href;
+          showToast("メールアプリを起動します");
+        });
+
+        document.addEventListener("visibilitychange", () => {
+          if (document.visibilityState === "hidden") sendUsageStatus("page_hidden", true);
+        });
+        window.addEventListener("pagehide", () => {
+          sendUsageStatus("page_hide", true);
+        });
+
+        window.addEventListener("keydown", (e) => {
+          if (!els.ageGateBackdrop.hidden) {
+            trapFocusInModal(e, els.ageGateBackdrop);
+            return;
+          }
+          if (!els.dlModalBackdrop.hidden) {
+            if (e.key === "Escape") closeDownloadModal();
+            else trapFocusInModal(e, els.dlModalBackdrop);
+            return;
+          }
+          if (e.key === "Escape" && state.currentIndex !== -1) {
+            closeViewer(true);
+          }
+        });
+
+        const scrollToTop = () => window.scrollTo({ top: 0, behavior: "smooth" });
+        els.scrollTopBtn.addEventListener("click", scrollToTop);
+        els.endTopBtn.addEventListener("click", scrollToTop);
+
+        els.nextWorkBtn.addEventListener("click", () => {
+          const next = getNextWork();
+          if (next) openWork(next.index, state.navigationOrder, true);
+        });
+
+        window.addEventListener("scroll", onViewerScroll, { passive: true });
+        window.addEventListener("resize", onViewerScroll, { passive: true });
+        window.addEventListener("popstate", handleHashRoute);
+        window.addEventListener("hashchange", handleHashRoute);
+      }
+
+      // Boot: 13歳以上確認前に表紙DL・本文表示・送信は一切行わない
+      cleanupLegacyStorage();
+      initWorks();
+      bindEvents();
+
+      if (checkStoredAgeConsent()) {
+        startAppAfterAgeOk();
+      } else {
+        openAgeGate(true);
+      }
+    })();
+  </script>
+</body>
+</html>
